@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Code for: Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing"
+title: "Code for: Do added network modules improve breast ultrasound segmentation? A multi-seed comparison with external testing and a decision threshold derived from the loss"
 type: software
 license: MIT
 version: "1.0.0"
@@ -14,7 +14,7 @@ keywords:
   - "breast ultrasound"
 preferred-citation:
   type: article
-  title: "Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing"
+  title: "Do added network modules improve breast ultrasound segmentation? A multi-seed comparison with external testing and a decision threshold derived from the loss"
   authors:
     - family-names: "Varghese"
       given-names: "Jobin"

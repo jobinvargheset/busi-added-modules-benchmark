@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
-  "title": "Code for: Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing",
-  "description": "Code and results for the article \"Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing\".",
+  "title": "Code for: Do added network modules improve breast ultrasound segmentation? A multi-seed comparison with external testing and a decision threshold derived from the loss",
+  "description": "Code and results for the article \"Do added network modules improve breast ultrasound segmentation? A multi-seed comparison with external testing and a decision threshold derived from the loss\".",
   "creators": [
     {
       "name": "Varghese, Jobin",
