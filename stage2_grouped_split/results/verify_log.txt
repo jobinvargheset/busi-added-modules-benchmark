@@ -1,0 +1,18 @@
+1_primary_BUSI ResUNet -0.12223 p=1.73e-07 (table 1.73e-07) holm=1.04e-06 [-0.1603 -0.082 ] OK
+1_primary_BUSI ResNet34UNet -0.12774 p=2.4e-07 (table 2.4e-07) holm=1.2e-06 [-0.1699 -0.0826] OK
+1_primary_BUSI PUUNet -0.07117 p=7.04e-06 (table 7.04e-06) holm=2.82e-05 [-0.101  -0.0402] OK
+1_primary_BUSI UNetPP -0.05927 p=7.73e-05 (table 7.73e-05) holm=0.000232 [-0.0891 -0.0296] OK
+1_primary_BUSI UNet -0.02316 p=0.0864 (table 0.0864) holm=0.173 [-0.0539  0.0076] OK
+1_primary_BUSI AttUNet -0.012 p=0.249 (table 0.249) holm=0.249 [-0.0406  0.0171] OK
+2_secondary_BUSBRA ResUNet -0.13258 p=8.96e-147 (table 8.96e-147) holm=5.37e-146 [-0.142  -0.1235] OK
+2_secondary_BUSBRA ResNet34UNet -0.08486 p=5.76e-58 (table 5.76e-58) holm=2.88e-57 [-0.0962 -0.0733] OK
+2_secondary_BUSBRA PUUNet -0.02153 p=4.47e-13 (table 4.47e-13) holm=1.79e-12 [-0.031  -0.0121] OK
+2_secondary_BUSBRA UNet -0.02538 p=6.82e-13 (table 6.82e-13) holm=2.05e-12 [-0.0355 -0.0152] OK
+2_secondary_BUSBRA AttUNet -0.01201 p=8.9e-08 (table 8.9e-08) holm=1.78e-07 [-0.0213 -0.0026] OK
+2_secondary_BUSBRA UNetPP -0.0128 p=2.98e-06 (table 2.98e-06) holm=2.98e-06 [-0.0239 -0.0016] OK
+3_ablation_BUSI MATPUSeg_noDAG -0.09985 p=5.06e-09 (table 5.06e-09) holm=2.53e-08 [-0.1295 -0.07  ] OK
+3_ablation_BUSI MATPUSeg_noMCD -0.08928 p=6.18e-07 (table 6.18e-07) holm=2.47e-06 [-0.1207 -0.0572] OK
+3_ablation_BUSI MATPUSeg_noTF -0.08746 p=2.33e-06 (table 2.33e-06) holm=6.98e-06 [-0.1199 -0.053 ] OK
+3_ablation_BUSI MATPUSeg_noPU -0.09251 p=6.92e-06 (table 6.92e-06) holm=1.38e-05 [-0.1302 -0.0535] OK
+3_ablation_BUSI MATPUSeg_BCEDice -0.10124 p=8.2e-06 (table 8.2e-06) holm=1.38e-05 [-0.1445 -0.0568] OK
+17 comparisons and 72 run means checked, 0 mismatches

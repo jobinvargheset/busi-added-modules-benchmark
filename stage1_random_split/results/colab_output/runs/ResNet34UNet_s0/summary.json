@@ -1,0 +1,39 @@
+{
+ "run": "ResNet34UNet_s0",
+ "model": "ResNet34UNet",
+ "seed": 0,
+ "best_epoch": 61,
+ "epochs_run": 82,
+ "best_val_dice": 0.7115660580553712,
+ "temperature": 1.231325387954712,
+ "params_M": 24.521697,
+ "latency_ms_single": 9.963810443878174,
+ "latency_ms_inference": 19.927620887756348,
+ "mc_dropout": false,
+ "train_minutes": 32.81820268233617,
+ "busi_test": {
+  "n": 156,
+  "auc": 0.9726604246652241,
+  "ap": 0.8359024314460922,
+  "ece": 0.015156713096278286,
+  "ece_T": 0.015366963576936838,
+  "dice_lesion": 0.7126939356772141,
+  "iou_lesion": 0.6172415605711664,
+  "hd95_lesion": 49.8031162407159,
+  "precision_lesion": 0.7663817717406964,
+  "recall_lesion": 0.7807518700418633,
+  "normal_fp_rate": 0.07407407407407407
+ },
+ "busbra": {
+  "n": 1875,
+  "auc": 0.9575710985890338,
+  "ap": 0.7781298758891582,
+  "ece": 0.02071861241953946,
+  "ece_T": 0.029314567621703716,
+  "dice_lesion": 0.6194046176682879,
+  "iou_lesion": 0.5170014403230367,
+  "hd95_lesion": 67.84730472380355,
+  "precision_lesion": 0.6933768961153681,
+  "recall_lesion": 0.7342759729472423
+ }
+}

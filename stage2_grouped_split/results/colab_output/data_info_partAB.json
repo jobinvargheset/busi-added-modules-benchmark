@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "img": 256,
+  "batch": 8,
+  "epochs": 100,
+  "warmup": 10,
+  "patience": 20,
+  "min_epochs": 50,
+  "lr": 0.001,
+  "wd": 0.0001,
+  "lr_min": 1e-06,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "split_seed": 2026,
+  "mc_k": 30,
+  "ds_weight": 0.4,
+  "tv_alpha": 0.7,
+  "ft_gamma": 1.3333333333333333,
+  "time_budget_h": 1000.0
+ },
+ "part": "AB",
+ "busi_n": 779,
+ "busi_duplicates_removed": [
+  [
+   "malignant/malignant (145).png",
+   "benign/benign (433).png"
+  ]
+ ],
+ "busbra_n": 1875,
+ "pos_weight": 11.648235020765972,
+ "device": "cuda",
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130"
+}

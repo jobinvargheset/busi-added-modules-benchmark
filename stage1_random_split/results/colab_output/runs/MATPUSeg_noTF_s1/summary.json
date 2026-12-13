@@ -1,0 +1,43 @@
+{
+ "run": "MATPUSeg_noTF_s1",
+ "model": "MATPUSeg_noTF",
+ "seed": 1,
+ "best_epoch": 52,
+ "epochs_run": 73,
+ "best_val_dice": 0.5955686748249828,
+ "temperature": 1.3434276580810547,
+ "params_M": 8.318393,
+ "latency_ms_single": 14.297056198120117,
+ "latency_ms_inference": 428.9116859436035,
+ "mc_dropout": true,
+ "train_minutes": 24.55478492975235,
+ "busi_test": {
+  "n": 156,
+  "auc": 0.960570293354561,
+  "ap": 0.7556133511602902,
+  "ece": 0.028998915300018798,
+  "ece_T": 0.04139655252822831,
+  "dice_lesion": 0.7121054550853059,
+  "iou_lesion": 0.5995143835336632,
+  "hd95_lesion": 34.97581531270322,
+  "precision_lesion": 0.687100738149699,
+  "recall_lesion": 0.8048699063948973,
+  "normal_fp_rate": 1.0,
+  "spearman_entropy_vs_1mdice": 0.5292466808496682,
+  "entropy_auroc_wrong_px": 0.9177365112716726
+ },
+ "busbra": {
+  "n": 1875,
+  "auc": 0.9472700612825474,
+  "ap": 0.721392944910362,
+  "ece": 0.037460988068257484,
+  "ece_T": 0.04764463946214231,
+  "dice_lesion": 0.6359342129926601,
+  "iou_lesion": 0.5109815883986203,
+  "hd95_lesion": 58.38383750937396,
+  "precision_lesion": 0.5780694433169038,
+  "recall_lesion": 0.8055205304908386,
+  "spearman_entropy_vs_1mdice": 0.5358698921645164,
+  "entropy_auroc_wrong_px": 0.8979465620572971
+ }
+}

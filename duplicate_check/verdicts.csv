@@ -1,0 +1,121 @@
+pair,test_id,other_id,other_split,verdict,note,whole,shift,mask_dice
+T1,benign/benign (263).png,benign/benign (226).png,train,same frame,,0.9572,0.0677,0.8933
+T2,normal/normal (51).png,normal/normal (54).png,train,same frame,,0.9268,0.8851,1.0
+T3,normal/normal (69).png,normal/normal (58).png,train,same frame,,0.9142,0.8987,1.0
+T4,benign/benign (203).png,benign/benign (289).png,train,same frame,,0.9059,0.0906,0.9642
+T5,benign/benign (284).png,benign/benign (285).png,train,same frame,,0.8963,0.9585,0.9394
+T6,benign/benign (294).png,benign/benign (235).png,train,same frame,,0.8718,0.0755,0.9192
+T7,benign/benign (263).png,benign/benign (278).png,train,same frame,,0.8609,0.0657,0.9412
+T8,benign/benign (204).png,benign/benign (249).png,train,same frame,,0.8476,0.0907,0.9431
+T9,benign/benign (268).png,benign/benign (217).png,train,same frame,,0.8384,0.0654,0.9561
+T10,normal/normal (68).png,normal/normal (55).png,train,same frame,,0.8351,0.767,1.0
+T11,benign/benign (222).png,benign/benign (267).png,train,same frame,,0.8329,0.09,0.936
+T12,benign/benign (156).png,benign/benign (105).png,train,same frame,,0.8112,0.7529,0.9329
+T13,benign/benign (4).png,benign/benign (321).png,train,same frame,,0.7601,0.9598,0.3302
+T14,benign/benign (292).png,benign/benign (225).png,train,same frame,,0.8032,0.0718,0.9112
+T15,benign/benign (203).png,benign/benign (273).png,train,same frame,,0.7994,0.8504,0.9674
+T16,normal/normal (64).png,normal/normal (63).png,train,same frame,,0.7983,0.7862,1.0
+T17,malignant/malignant (119).png,malignant/malignant (118).png,train,same frame,,0.6013,0.9395,0.8661
+T18,benign/benign (424).png,benign/benign (308).png,train,same frame,,0.6893,0.9383,0.8179
+T19,malignant/malignant (17).png,malignant/malignant (88).png,train,same frame,,0.5009,0.9377,0.9403
+T20,benign/benign (274).png,benign/benign (200).png,train,same frame,,0.5129,0.9249,0.9463
+T21,benign/benign (275).png,benign/benign (209).png,train,same frame,,0.4482,0.9178,0.9495
+T22,normal/normal (42).png,normal/normal (62).png,train,same frame,,0.5418,0.9144,1.0
+T23,benign/benign (307).png,benign/benign (419).png,train,same frame,,0.5839,0.9121,0.9136
+T24,benign/benign (204).png,benign/benign (282).png,train,same frame,,0.5623,0.9076,0.9634
+T25,malignant/malignant (78).png,malignant/malignant (77).png,train,same frame,,0.0616,0.9075,0.8929
+T26,normal/normal (68).png,normal/normal (57).png,train,same frame,,0.7621,0.8054,1.0
+T27,normal/normal (64).png,normal/normal (21).png,train,same frame,,0.6732,0.8906,1.0
+T28,benign/benign (133).png,benign/benign (51).png,train,same frame,,0.5787,0.8881,0.9251
+T29,benign/benign (21).png,benign/benign (154).png,train,same frame,,0.0085,0.8653,0.7908
+T30,malignant/malignant (106).png,malignant/malignant (107).png,train,same frame,,0.2007,0.8571,0.3023
+T31,normal/normal (51).png,normal/normal (52).png,train,same frame,,0.6655,0.8563,1.0
+T32,normal/normal (42).png,normal/normal (45).png,val,same frame,,0.6853,0.8555,1.0
+T33,malignant/malignant (78).png,benign/benign (333).png,train,same frame,,0.1696,0.8551,0.8701
+T34,normal/normal (68).png,normal/normal (67).png,train,same frame,,0.6165,0.8512,1.0
+T35,benign/benign (293).png,benign/benign (225).png,train,same frame,,0.7141,0.0765,0.8792
+T36,benign/benign (326).png,benign/benign (9).png,train,same frame,,0.2866,0.8428,0.9415
+T37,benign/benign (138).png,benign/benign (60).png,train,same frame,,0.2888,0.817,0.7558
+T38,benign/benign (332).png,benign/benign (15).png,train,same frame,,0.5372,0.8164,0.8665
+T39,normal/normal (125).png,normal/normal (22).png,train,same frame,,0.6247,0.8148,1.0
+T40,benign/benign (232).png,benign/benign (276).png,train,same frame,,0.482,0.8114,0.9662
+T41,benign/benign (81).png,benign/benign (197).png,val,same frame,,0.6383,0.8078,0.8965
+T42,benign/benign (128).png,benign/benign (30).png,train,same frame,,0.4452,0.7764,0.9579
+T43,benign/benign (280).png,benign/benign (259).png,train,same frame,,0.6533,0.0585,0.9549
+T44,normal/normal (69).png,normal/normal (60).png,val,same frame,,0.6523,0.738,1.0
+T45,benign/benign (302).png,benign/benign (201).png,train,same frame,,0.6517,0.0725,0.0
+T46,benign/benign (395).png,benign/benign (411).png,train,same frame,,0.5799,0.7715,0.9604
+T47,normal/normal (123).png,normal/normal (29).png,val,same frame,,0.2821,0.7673,1.0
+T48,benign/benign (305).png,benign/benign (245).png,train,same frame,,0.6452,0.0611,0.858
+T49,benign/benign (16).png,benign/benign (151).png,val,same frame,,0.2451,0.762,0.8197
+T50,normal/normal (28).png,normal/normal (126).png,train,same frame,,0.4638,0.7474,1.0
+T51,normal/normal (119).png,normal/normal (30).png,train,same frame,,0.4954,0.7429,1.0
+T52,benign/benign (280).png,benign/benign (229).png,train,same frame,,0.4154,0.7331,0.9404
+T53,benign/benign (325).png,benign/benign (8).png,train,same frame,,0.4638,0.7155,0.9395
+T54,malignant/malignant (9).png,malignant/malignant (7).png,train,same frame,borderline: possibly neighbouring video frames,0.3739,0.7132,0.8601
+T55,malignant/malignant (81).png,malignant/malignant (80).png,train,same frame,,-0.0211,0.7097,0.3513
+T56,malignant/malignant (9).png,malignant/malignant (8).png,train,same frame,borderline: possibly neighbouring video frames,0.5857,0.6274,0.9174
+T57,benign/benign (236).png,benign/benign (247).png,val,same frame,,0.5656,0.0575,0.0
+T58,benign/benign (119).png,benign/benign (122).png,train,possibly same patient,,0.5336,0.6587,0.5007
+T59,benign/benign (232).png,benign/benign (287).png,train,same frame,,0.5414,0.102,0.9605
+T60,malignant/malignant (111).png,malignant/malignant (15).png,val,same frame,,0.532,0.0721,0.8728
+T61,benign/benign (216).png,benign/benign (265).png,train,same frame,,0.4908,0.0735,0.8872
+T62,benign/benign (116).png,benign/benign (114).png,val,possibly same patient,,0.4265,0.5793,0.0
+T63,malignant/malignant (14).png,malignant/malignant (123).png,train,same frame,,0.4554,0.0747,0.9005
+T64,benign/benign (297).png,benign/benign (209).png,train,same frame,,0.4083,0.0629,0.9524
+T65,benign/benign (116).png,benign/benign (122).png,train,possibly same patient,,0.352,0.4804,0.0
+T66,benign/benign (224).png,benign/benign (304).png,train,same frame,,0.381,0.0626,0.8423
+T67,benign/benign (116).png,benign/benign (108).png,train,possibly same patient,,0.3136,0.443,0.0
+T68,benign/benign (119).png,benign/benign (114).png,val,possibly same patient,,0.3499,0.3608,0.0385
+T69,benign/benign (244).png,benign/benign (251).png,train,same frame,,0.3228,0.0682,0.9376
+T70,malignant/malignant (9).png,malignant/malignant (6).png,train,possibly same patient,,0.2166,0.3413,0.7925
+T71,normal/normal (42).png,normal/normal (49).png,train,same frame,,0.2767,0.0664,1.0
+T72,benign/benign (290).png,benign/benign (200).png,train,same frame,,0.2766,0.0816,0.9786
+T73,malignant/malignant (9).png,malignant/malignant (5).png,val,possibly same patient,,0.101,0.3272,0.7001
+T74,malignant/malignant (9).png,malignant/malignant (4).png,train,possibly same patient,,0.1112,0.2941,0.7319
+T75,benign/benign (116).png,benign/benign (94).png,train,possibly same patient,,0.2026,0.1919,0.0
+T76,benign/benign (119).png,benign/benign (108).png,train,possibly same patient,,0.2013,0.2385,0.0
+T77,malignant/malignant (28).png,malignant/malignant (27).png,train,possibly same patient,,0.106,0.209,0.8022
+T78,benign/benign (119).png,benign/benign (94).png,train,possibly same patient,,0.1637,0.1215,0.0
+T79,benign/benign (332).png,benign/benign (392).png,train,different,,0.1367,0.1076,0.0218
+T80,benign/benign (232).png,benign/benign (261).png,train,possibly same patient,,0.127,0.078,0.4575
+T81,malignant/malignant (117).png,malignant/malignant (115).png,train,possibly same patient,,0.0524,0.1436,0.2024
+T82,benign/benign (284).png,benign/benign (12).png,train,different,,0.1174,0.0873,0.0
+T83,benign/benign (385).png,benign/benign (396).png,train,different,,0.117,0.1179,0.173
+T84,benign/benign (284).png,benign/benign (329).png,train,different,,0.1145,0.0731,0.0
+T85,normal/normal (130).png,malignant/malignant (85).png,val,different,,0.1143,0.0843,0.0
+T86,normal/normal (119).png,benign/benign (62).png,train,different,,-0.0186,0.1357,0.0
+T87,benign/benign (116).png,normal/normal (103).png,train,different,,0.1131,0.0752,0.0
+T88,benign/benign (116).png,benign/benign (392).png,train,different,,0.1129,0.0663,0.0
+T89,malignant/malignant (120).png,malignant/malignant (122).png,train,possibly same patient,,0.0543,0.1331,0.675
+T90,benign/benign (385).png,normal/normal (40).png,train,different,,0.1088,0.091,0.0
+T91,benign/benign (385).png,benign/benign (408).png,train,different,,0.1085,0.1,0.6587
+T92,malignant/malignant (14).png,benign/benign (63).png,train,different,,0.1083,0.0612,0.1122
+T93,benign/benign (232).png,benign/benign (234).png,train,possibly same patient,,0.1068,0.102,0.4579
+T94,benign/benign (385).png,normal/normal (33).png,train,different,,0.1067,0.0719,0.0
+T95,benign/benign (176).png,benign/benign (59).png,train,different,,0.1066,0.0778,0.0
+T96,benign/benign (332).png,benign/benign (340).png,train,different,,0.0929,0.1254,0.0735
+T97,normal/normal (119).png,benign/benign (140).png,train,different,,-0.0141,0.1252,0.0
+T98,benign/benign (385).png,benign/benign (392).png,train,different,,0.1052,0.1001,0.1957
+T99,malignant/malignant (10).png,benign/benign (338).png,train,different,,0.1043,0.0803,0.1947
+T100,benign/benign (385).png,normal/normal (103).png,train,different,,0.104,0.1072,0.0
+T101,normal/normal (123).png,benign/benign (355).png,train,different,,0.1037,0.0912,0.0
+T102,normal/normal (51).png,benign/benign (102).png,train,different,,0.1036,0.0693,0.0
+T103,malignant/malignant (9).png,normal/normal (78).png,train,different,,0.1036,0.1079,0.0
+T104,benign/benign (4).png,malignant/malignant (48).png,train,different,,0.1027,0.0642,0.0827
+T105,normal/normal (119).png,malignant/malignant (125).png,train,different,,0.0476,0.1218,0.0
+T106,benign/benign (385).png,benign/benign (94).png,train,different,,0.1023,0.0827,0.0
+T107,normal/normal (123).png,normal/normal (78).png,train,different,,0.0627,0.1213,1.0
+T108,malignant/malignant (10).png,benign/benign (363).png,train,different,,0.0196,0.1205,0.0
+T109,benign/benign (395).png,malignant/malignant (115).png,train,different,,0.1003,0.0633,0.5102
+T110,normal/normal (119).png,benign/benign (343).png,train,different,,0.0142,0.1184,0.0
+T111,normal/normal (133).png,benign/benign (303).png,train,different,,0.0157,0.1184,0.0
+T112,normal/normal (89).png,benign/benign (334).png,train,different,,0.0994,0.0848,0.0
+T113,normal/normal (102).png,benign/benign (212).png,train,different,,0.0994,0.0728,0.0
+T114,benign/benign (161).png,benign/benign (86).png,train,different,,0.099,0.0596,0.0
+T115,benign/benign (204).png,normal/normal (2).png,train,different,,0.0989,0.0679,0.0
+T116,benign/benign (116).png,benign/benign (61).png,train,possibly same patient,,0.0981,0.1154,0.0
+T117,benign/benign (204).png,benign/benign (206).png,train,possibly same patient,,0.0676,0.1164,0.834
+T118,normal/normal (51).png,malignant/malignant (122).png,train,different,,0.0978,0.0742,0.0
+T119,benign/benign (119).png,normal/normal (103).png,train,different,,0.0978,0.0833,0.0
+T120,benign/benign (190).png,benign/benign (137).png,train,different,,0.0977,0.0593,0.0

@@ -1,0 +1,592 @@
+[    0.2 min] BUSI: 779 images after removing 1 exact duplicates; {'benign': 437, 'malignant': 209, 'normal': 133}
+[    0.2 min] split sizes {'train': 564, 'test': 115, 'val': 57, 'unused': 43}
+[    0.3 min] BUS-BRA: 1875 images
+[    0.3 min] lesion pixel fraction (train) 0.0791 -> BCE pos_weight 11.65
+[    0.4 min] MATPUSeg: 12.66 M parameters
+[    0.4 min] PUUNet: 8.12 M parameters
+[    0.4 min] ResUNet: 8.12 M parameters
+[    0.4 min] UNet: 7.76 M parameters
+[    0.4 min] AttUNet: 7.85 M parameters
+[    0.4 min] UNetPP: 9.16 M parameters
+[    0.4 min] ResNet34UNet: 24.52 M parameters
+[    0.4 min] MATPUSeg_noPU: 12.66 M parameters
+[    0.4 min] MATPUSeg_noDAG: 12.46 M parameters
+[    0.4 min] MATPUSeg_noTF: 8.32 M parameters
+[    0.4 min] MATPUSeg_noMCD: 12.66 M parameters
+[    0.4 min] MATPUSeg_BCEDice: 12.66 M parameters
+[    0.8 min] MATPUSeg_s0 ep 0 loss 2.8704 val_dice 0.2618 21.5s
+[    1.1 min] MATPUSeg_s0 ep 1 loss 2.4221 val_dice 0.3112 19.3s
+[    1.4 min] MATPUSeg_s0 ep 2 loss 2.3320 val_dice 0.3198 19.2s
+[    4.2 min] MATPUSeg_s0 ep 10 loss 2.1853 val_dice 0.4025 21.4s
+[    7.6 min] MATPUSeg_s0 ep 20 loss 1.8546 val_dice 0.5008 21.1s
+[   11.2 min] MATPUSeg_s0 ep 30 loss 1.6794 val_dice 0.5194 20.9s
+[   14.7 min] MATPUSeg_s0 ep 40 loss 1.5982 val_dice 0.5238 21.0s
+[   18.1 min] MATPUSeg_s0 ep 50 loss 1.4648 val_dice 0.5682 20.9s
+[   29.5 min] MATPUSeg_s0 done: {"n": 115, "auc": 0.9399, "ap": 0.7214, "ece": 0.0565, "ece_T": 0.0667, "dice_lesion": 0.6494, "iou_lesion": 0.5288, "hd95_lesion": 54.6845, "precision_lesion": 0.6005, "recall_lesion": 0.8157, "normal_fp_rate": 1.0, "spearman_entropy_vs_1mdice": 0.6828, "entropy_auroc_wrong_px": 0.8891}
+[   29.7 min] PUUNet_s0 ep 0 loss 1.9239 val_dice 0.2735 15.4s
+[   30.0 min] PUUNet_s0 ep 1 loss 1.6420 val_dice 0.3123 15.7s
+[   30.2 min] PUUNet_s0 ep 2 loss 1.5983 val_dice 0.3940 15.9s
+[   32.4 min] PUUNet_s0 ep 10 loss 1.4302 val_dice 0.4399 16.5s
+[   35.0 min] PUUNet_s0 ep 20 loss 1.1273 val_dice 0.4720 16.1s
+[   37.6 min] PUUNet_s0 ep 30 loss 1.0713 val_dice 0.4742 16.5s
+[   40.2 min] PUUNet_s0 ep 40 loss 1.0263 val_dice 0.5148 16.8s
+[   42.8 min] PUUNet_s0 ep 50 loss 0.9328 val_dice 0.5443 16.1s
+[   45.5 min] PUUNet_s0 ep 60 loss 0.8449 val_dice 0.6103 16.2s
+[   48.1 min] PUUNet_s0 ep 70 loss 0.7530 val_dice 0.5707 16.4s
+[   50.8 min] PUUNet_s0 ep 80 loss 0.7224 val_dice 0.5866 16.8s
+[   53.4 min] PUUNet_s0 ep 90 loss 0.6708 val_dice 0.6241 16.6s
+[   56.1 min] PUUNet_s0 done: {"n": 115, "auc": 0.9534, "ap": 0.7468, "ece": 0.066, "ece_T": 0.0722, "dice_lesion": 0.6747, "iou_lesion": 0.5595, "hd95_lesion": 53.3913, "precision_lesion": 0.6246, "recall_lesion": 0.854, "normal_fp_rate": 0.8333}
+[   56.3 min] ResUNet_s0 ep 0 loss 1.9599 val_dice 0.2448 15.1s
+[   56.6 min] ResUNet_s0 ep 1 loss 1.6674 val_dice 0.2694 15.4s
+[   56.9 min] ResUNet_s0 ep 2 loss 1.5632 val_dice 0.3554 15.8s
+[   59.0 min] ResUNet_s0 ep 10 loss 1.3644 val_dice 0.4397 16.7s
+[   61.6 min] ResUNet_s0 ep 20 loss 1.1340 val_dice 0.5101 17.7s
+[   64.1 min] ResUNet_s0 ep 30 loss 1.0042 val_dice 0.5435 15.7s
+[   66.7 min] ResUNet_s0 ep 40 loss 0.9067 val_dice 0.5330 15.6s
+[   69.2 min] ResUNet_s0 ep 50 loss 0.7936 val_dice 0.6091 16.0s
+[   71.8 min] ResUNet_s0 ep 60 loss 0.7337 val_dice 0.6346 16.4s
+[   74.5 min] ResUNet_s0 ep 70 loss 0.6085 val_dice 0.6747 16.5s
+[   77.1 min] ResUNet_s0 ep 80 loss 0.5587 val_dice 0.6783 16.3s
+[   79.7 min] ResUNet_s0 ep 90 loss 0.4908 val_dice 0.6892 16.6s
+[   83.0 min] ResUNet_s0 done: {"n": 115, "auc": 0.9639, "ap": 0.8053, "ece": 0.0431, "ece_T": 0.0465, "dice_lesion": 0.7381, "iou_lesion": 0.6363, "hd95_lesion": 43.9991, "precision_lesion": 0.7244, "recall_lesion": 0.8489, "normal_fp_rate": 0.6667}
+[   83.2 min] UNet_s0 ep 0 loss 1.9327 val_dice 0.2023 13.8s
+[   83.5 min] UNet_s0 ep 1 loss 1.7187 val_dice 0.2936 13.7s
+[   83.7 min] UNet_s0 ep 2 loss 1.5790 val_dice 0.3896 13.0s
+[   85.5 min] UNet_s0 ep 10 loss 1.3422 val_dice 0.3822 15.4s
+[   87.9 min] UNet_s0 ep 20 loss 1.2204 val_dice 0.5608 14.7s
+[   90.2 min] UNet_s0 ep 30 loss 1.1366 val_dice 0.4043 14.3s
+[   92.5 min] UNet_s0 ep 40 loss 1.0742 val_dice 0.4476 14.7s
+[   94.8 min] UNet_s0 ep 50 loss 0.9565 val_dice 0.5504 13.8s
+[   97.1 min] UNet_s0 ep 60 loss 0.8774 val_dice 0.6242 13.9s
+[   99.4 min] UNet_s0 ep 70 loss 0.7767 val_dice 0.5672 13.3s
+[  101.7 min] UNet_s0 ep 80 loss 0.7257 val_dice 0.6492 12.2s
+[  104.0 min] UNet_s0 ep 90 loss 0.6231 val_dice 0.6520 14.6s
+[  105.0 min] UNet_s0 done: {"n": 115, "auc": 0.962, "ap": 0.7952, "ece": 0.0511, "ece_T": 0.0632, "dice_lesion": 0.618, "iou_lesion": 0.5029, "hd95_lesion": 81.2823, "precision_lesion": 0.5913, "recall_lesion": 0.8236, "normal_fp_rate": 0.6111}
+[  105.2 min] AttUNet_s0 ep 0 loss 1.9482 val_dice 0.2270 13.0s
+[  105.5 min] AttUNet_s0 ep 1 loss 1.7404 val_dice 0.2772 13.4s
+[  105.7 min] AttUNet_s0 ep 2 loss 1.6070 val_dice 0.4749 14.5s
+[  107.6 min] AttUNet_s0 ep 10 loss 1.3325 val_dice 0.4042 14.9s
+[  110.0 min] AttUNet_s0 ep 20 loss 1.2053 val_dice 0.5601 15.2s
+[  112.4 min] AttUNet_s0 ep 30 loss 1.1276 val_dice 0.3929 13.8s
+[  114.8 min] AttUNet_s0 ep 40 loss 1.0809 val_dice 0.4340 14.9s
+[  117.2 min] AttUNet_s0 ep 50 loss 0.9471 val_dice 0.5842 15.4s
+[  119.6 min] AttUNet_s0 ep 60 loss 0.8817 val_dice 0.6083 13.7s
+[  122.0 min] AttUNet_s0 ep 70 loss 0.7841 val_dice 0.5883 15.3s
+[  124.4 min] AttUNet_s0 ep 80 loss 0.7215 val_dice 0.6322 15.0s
+[  126.0 min] AttUNet_s0 done: {"n": 115, "auc": 0.9563, "ap": 0.7858, "ece": 0.045, "ece_T": 0.053, "dice_lesion": 0.6384, "iou_lesion": 0.5264, "hd95_lesion": 69.1978, "precision_lesion": 0.6112, "recall_lesion": 0.8203, "normal_fp_rate": 0.6111}
+[  126.4 min] UNetPP_s0 ep 0 loss 1.8317 val_dice 0.2716 25.1s
+[  126.8 min] UNetPP_s0 ep 1 loss 1.6733 val_dice 0.2871 25.4s
+[  127.2 min] UNetPP_s0 ep 2 loss 1.5530 val_dice 0.4166 24.7s
+[  130.6 min] UNetPP_s0 ep 10 loss 1.3386 val_dice 0.4914 25.7s
+[  134.8 min] UNetPP_s0 ep 20 loss 1.2096 val_dice 0.5593 25.1s
+[  139.0 min] UNetPP_s0 ep 30 loss 1.1222 val_dice 0.4484 25.2s
+[  143.1 min] UNetPP_s0 ep 40 loss 1.0782 val_dice 0.4370 25.1s
+[  147.4 min] UNetPP_s0 ep 50 loss 0.9165 val_dice 0.6054 25.7s
+[  151.5 min] UNetPP_s0 ep 60 loss 0.8530 val_dice 0.6541 25.2s
+[  155.7 min] UNetPP_s0 ep 70 loss 0.7578 val_dice 0.5685 25.0s
+[  159.8 min] UNetPP_s0 ep 80 loss 0.6834 val_dice 0.6783 25.4s
+[  163.9 min] UNetPP_s0 ep 90 loss 0.5893 val_dice 0.6915 25.1s
+[  165.8 min] UNetPP_s0 done: {"n": 115, "auc": 0.966, "ap": 0.8082, "ece": 0.034, "ece_T": 0.0451, "dice_lesion": 0.636, "iou_lesion": 0.5244, "hd95_lesion": 70.0098, "precision_lesion": 0.6263, "recall_lesion": 0.7981, "normal_fp_rate": 0.3889}
+[  166.1 min] ResNet34UNet_s0 ep 0 loss 1.6282 val_dice 0.2868 14.4s
+[  166.3 min] ResNet34UNet_s0 ep 1 loss 1.3973 val_dice 0.4718 14.7s
+[  166.6 min] ResNet34UNet_s0 ep 2 loss 1.2993 val_dice 0.3953 16.3s
+[  168.7 min] ResNet34UNet_s0 ep 10 loss 1.2071 val_dice 0.5481 16.2s
+[  171.3 min] ResNet34UNet_s0 ep 20 loss 1.0137 val_dice 0.5916 15.8s
+[  174.2 min] ResNet34UNet_s0 ep 30 loss 0.9118 val_dice 0.5511 15.2s
+[  176.9 min] ResNet34UNet_s0 ep 40 loss 0.8627 val_dice 0.5632 16.2s
+[  179.6 min] ResNet34UNet_s0 ep 50 loss 0.7439 val_dice 0.6558 14.8s
+[  182.3 min] ResNet34UNet_s0 ep 60 loss 0.7360 val_dice 0.6445 16.0s
+[  185.1 min] ResNet34UNet_s0 ep 70 loss 0.5462 val_dice 0.6540 15.9s
+[  187.7 min] ResNet34UNet_s0 ep 80 loss 0.4834 val_dice 0.6787 16.0s
+[  190.7 min] ResNet34UNet_s0 done: {"n": 115, "auc": 0.9704, "ap": 0.8258, "ece": 0.0284, "ece_T": 0.0277, "dice_lesion": 0.7263, "iou_lesion": 0.6271, "hd95_lesion": 39.4439, "precision_lesion": 0.7296, "recall_lesion": 0.8203, "normal_fp_rate": 0.4444}
+[  191.0 min] MATPUSeg_s1 ep 0 loss 2.8268 val_dice 0.3157 19.8s
+[  191.4 min] MATPUSeg_s1 ep 1 loss 2.3591 val_dice 0.3545 20.2s
+[  191.7 min] MATPUSeg_s1 ep 2 loss 2.2888 val_dice 0.3079 20.9s
+[  194.5 min] MATPUSeg_s1 ep 10 loss 2.1513 val_dice 0.2485 21.4s
+[  198.0 min] MATPUSeg_s1 ep 20 loss 1.9490 val_dice 0.3561 21.3s
+[  201.5 min] MATPUSeg_s1 ep 30 loss 2.0175 val_dice 0.3932 21.2s
+[  204.9 min] MATPUSeg_s1 ep 40 loss 1.9642 val_dice 0.3932 20.4s
+[  218.4 min] MATPUSeg_s1 done: {"n": 115, "auc": 0.9226, "ap": 0.646, "ece": 0.1395, "ece_T": 0.1578, "dice_lesion": 0.5097, "iou_lesion": 0.3788, "hd95_lesion": 73.2139, "precision_lesion": 0.4123, "recall_lesion": 0.8886, "normal_fp_rate": 1.0, "spearman_entropy_vs_1mdice": 0.6747, "entropy_auroc_wrong_px": 0.8191}
+[  218.6 min] PUUNet_s1 ep 0 loss 1.8836 val_dice 0.3238 15.6s
+[  218.9 min] PUUNet_s1 ep 1 loss 1.7082 val_dice 0.3033 15.7s
+[  219.1 min] PUUNet_s1 ep 2 loss 1.6462 val_dice 0.3280 15.6s
+[  221.3 min] PUUNet_s1 ep 10 loss 1.4849 val_dice 0.3653 16.9s
+[  224.0 min] PUUNet_s1 ep 20 loss 1.2465 val_dice 0.4091 16.2s
+[  226.7 min] PUUNet_s1 ep 30 loss 1.1330 val_dice 0.4999 16.5s
+[  229.4 min] PUUNet_s1 ep 40 loss 1.0040 val_dice 0.5071 16.5s
+[  232.1 min] PUUNet_s1 ep 50 loss 0.9149 val_dice 0.5748 17.8s
+[  234.7 min] PUUNet_s1 ep 60 loss 0.8485 val_dice 0.5811 16.4s
+[  237.4 min] PUUNet_s1 ep 70 loss 0.8008 val_dice 0.6052 17.1s
+[  240.1 min] PUUNet_s1 ep 80 loss 0.7322 val_dice 0.6221 17.5s
+[  242.8 min] PUUNet_s1 ep 90 loss 0.6918 val_dice 0.6231 17.5s
+[  244.1 min] PUUNet_s1 done: {"n": 115, "auc": 0.9348, "ap": 0.7178, "ece": 0.037, "ece_T": 0.0348, "dice_lesion": 0.6356, "iou_lesion": 0.5177, "hd95_lesion": 55.0332, "precision_lesion": 0.6654, "recall_lesion": 0.7594, "normal_fp_rate": 0.7778}
+[  244.4 min] ResUNet_s1 ep 0 loss 1.8919 val_dice 0.3471 16.3s
+[  244.7 min] ResUNet_s1 ep 1 loss 1.6820 val_dice 0.2862 15.9s
+[  245.0 min] ResUNet_s1 ep 2 loss 1.5995 val_dice 0.3181 16.0s
+[  247.1 min] ResUNet_s1 ep 10 loss 1.3669 val_dice 0.3936 17.3s
+[  249.8 min] ResUNet_s1 ep 20 loss 1.1009 val_dice 0.4637 16.4s
+[  252.5 min] ResUNet_s1 ep 30 loss 1.0053 val_dice 0.5300 16.8s
+[  255.1 min] ResUNet_s1 ep 40 loss 0.8759 val_dice 0.5689 16.8s
+[  257.7 min] ResUNet_s1 ep 50 loss 0.7822 val_dice 0.5756 16.0s
+[  260.3 min] ResUNet_s1 ep 60 loss 0.7393 val_dice 0.6282 16.2s
+[  263.0 min] ResUNet_s1 ep 70 loss 0.6657 val_dice 0.5888 16.6s
+[  265.7 min] ResUNet_s1 ep 80 loss 0.5771 val_dice 0.6814 17.4s
+[  268.4 min] ResUNet_s1 ep 90 loss 0.5493 val_dice 0.6689 16.9s
+[  271.8 min] ResUNet_s1 done: {"n": 115, "auc": 0.9494, "ap": 0.777, "ece": 0.0535, "ece_T": 0.0548, "dice_lesion": 0.7156, "iou_lesion": 0.6091, "hd95_lesion": 50.2419, "precision_lesion": 0.7043, "recall_lesion": 0.8354, "normal_fp_rate": 0.9444}
+[  272.0 min] UNet_s1 ep 0 loss 1.9612 val_dice 0.1870 13.4s
+[  272.2 min] UNet_s1 ep 1 loss 1.7075 val_dice 0.2656 14.0s
+[  272.5 min] UNet_s1 ep 2 loss 1.5801 val_dice 0.3553 14.4s
+[  274.4 min] UNet_s1 ep 10 loss 1.3079 val_dice 0.3132 13.4s
+[  276.7 min] UNet_s1 ep 20 loss 1.1713 val_dice 0.4035 13.3s
+[  279.1 min] UNet_s1 ep 30 loss 1.0944 val_dice 0.4723 15.0s
+[  281.4 min] UNet_s1 ep 40 loss 1.0530 val_dice 0.5156 14.1s
+[  283.7 min] UNet_s1 ep 50 loss 1.0060 val_dice 0.4955 13.5s
+[  286.0 min] UNet_s1 ep 60 loss 0.8993 val_dice 0.6247 14.4s
+[  288.3 min] UNet_s1 ep 70 loss 0.8103 val_dice 0.6266 14.2s
+[  290.6 min] UNet_s1 ep 80 loss 0.7098 val_dice 0.6575 13.8s
+[  292.8 min] UNet_s1 done: {"n": 115, "auc": 0.9622, "ap": 0.7943, "ece": 0.0447, "ece_T": 0.0506, "dice_lesion": 0.6263, "iou_lesion": 0.5142, "hd95_lesion": 74.79, "precision_lesion": 0.6164, "recall_lesion": 0.8051, "normal_fp_rate": 0.7222}
+[  293.0 min] AttUNet_s1 ep 0 loss 1.9310 val_dice 0.2316 14.2s
+[  293.3 min] AttUNet_s1 ep 1 loss 1.6866 val_dice 0.2817 14.4s
+[  293.5 min] AttUNet_s1 ep 2 loss 1.5674 val_dice 0.4337 15.1s
+[  295.5 min] AttUNet_s1 ep 10 loss 1.2979 val_dice 0.4383 15.1s
+[  297.9 min] AttUNet_s1 ep 20 loss 1.1671 val_dice 0.4269 15.4s
+[  300.4 min] AttUNet_s1 ep 30 loss 1.0962 val_dice 0.4952 15.2s
+[  302.8 min] AttUNet_s1 ep 40 loss 1.0579 val_dice 0.4823 15.4s
+[  305.3 min] AttUNet_s1 ep 50 loss 1.0238 val_dice 0.5165 15.2s
+[  307.8 min] AttUNet_s1 ep 60 loss 0.9043 val_dice 0.6545 15.9s
+[  310.2 min] AttUNet_s1 ep 70 loss 0.8183 val_dice 0.5853 14.4s
+[  312.6 min] AttUNet_s1 ep 80 loss 0.7183 val_dice 0.6806 15.5s
+[  315.1 min] AttUNet_s1 ep 90 loss 0.6609 val_dice 0.6944 15.0s
+[  318.1 min] AttUNet_s1 done: {"n": 115, "auc": 0.958, "ap": 0.7933, "ece": 0.0414, "ece_T": 0.053, "dice_lesion": 0.6442, "iou_lesion": 0.5333, "hd95_lesion": 79.9573, "precision_lesion": 0.6369, "recall_lesion": 0.8149, "normal_fp_rate": 0.7222}
+[  318.6 min] UNetPP_s1 ep 0 loss 1.8224 val_dice 0.2702 25.3s
+[  319.0 min] UNetPP_s1 ep 1 loss 1.6546 val_dice 0.2963 25.4s
+[  319.4 min] UNetPP_s1 ep 2 loss 1.5652 val_dice 0.3895 25.0s
+[  322.8 min] UNetPP_s1 ep 10 loss 1.3016 val_dice 0.3449 25.3s
+[  327.0 min] UNetPP_s1 ep 20 loss 1.1623 val_dice 0.3580 25.1s
+[  331.1 min] UNetPP_s1 ep 30 loss 1.0836 val_dice 0.3908 25.2s
+[  335.3 min] UNetPP_s1 ep 40 loss 1.0522 val_dice 0.5065 25.5s
+[  339.5 min] UNetPP_s1 ep 50 loss 1.0068 val_dice 0.5348 25.1s
+[  343.7 min] UNetPP_s1 ep 60 loss 0.8922 val_dice 0.6297 25.3s
+[  347.9 min] UNetPP_s1 ep 70 loss 0.8007 val_dice 0.5972 25.2s
+[  352.1 min] UNetPP_s1 ep 80 loss 0.6926 val_dice 0.6718 25.2s
+[  356.3 min] UNetPP_s1 ep 90 loss 0.6139 val_dice 0.6839 25.5s
+[  361.4 min] UNetPP_s1 done: {"n": 115, "auc": 0.9605, "ap": 0.7978, "ece": 0.0366, "ece_T": 0.0432, "dice_lesion": 0.6623, "iou_lesion": 0.5521, "hd95_lesion": 73.5571, "precision_lesion": 0.6626, "recall_lesion": 0.8208, "normal_fp_rate": 0.5556}
+[  361.7 min] ResNet34UNet_s1 ep 0 loss 1.6881 val_dice 0.3065 13.5s
+[  361.9 min] ResNet34UNet_s1 ep 1 loss 1.4481 val_dice 0.2695 14.3s
+[  362.2 min] ResNet34UNet_s1 ep 2 loss 1.3360 val_dice 0.5378 13.9s
+[  364.2 min] ResNet34UNet_s1 ep 10 loss 1.1838 val_dice 0.3723 15.3s
+[  366.7 min] ResNet34UNet_s1 ep 20 loss 0.9528 val_dice 0.5403 13.8s
+[  369.3 min] ResNet34UNet_s1 ep 30 loss 0.8843 val_dice 0.5024 14.9s
+[  372.0 min] ResNet34UNet_s1 ep 40 loss 0.8429 val_dice 0.6077 13.8s
+[  374.6 min] ResNet34UNet_s1 ep 50 loss 0.7823 val_dice 0.6289 15.8s
+[  377.2 min] ResNet34UNet_s1 ep 60 loss 0.6774 val_dice 0.6428 14.7s
+[  379.9 min] ResNet34UNet_s1 ep 70 loss 0.5542 val_dice 0.6610 15.1s
+[  382.5 min] ResNet34UNet_s1 ep 80 loss 0.5071 val_dice 0.7135 15.8s
+[  385.1 min] ResNet34UNet_s1 ep 90 loss 0.4535 val_dice 0.7077 15.9s
+[  388.3 min] ResNet34UNet_s1 done: {"n": 115, "auc": 0.9612, "ap": 0.8298, "ece": 0.0291, "ece_T": 0.0226, "dice_lesion": 0.7196, "iou_lesion": 0.6259, "hd95_lesion": 50.0812, "precision_lesion": 0.7395, "recall_lesion": 0.8073, "normal_fp_rate": 0.3333}
+[  388.6 min] MATPUSeg_s2 ep 0 loss 2.9729 val_dice 0.2265 20.4s
+[  389.0 min] MATPUSeg_s2 ep 1 loss 2.5251 val_dice 0.3063 20.8s
+[  389.3 min] MATPUSeg_s2 ep 2 loss 2.3664 val_dice 0.3182 21.3s
+[  392.1 min] MATPUSeg_s2 ep 10 loss 2.3308 val_dice 0.3750 21.5s
+[  395.7 min] MATPUSeg_s2 ep 20 loss 2.0783 val_dice 0.3146 21.4s
+[  399.2 min] MATPUSeg_s2 ep 30 loss 1.9458 val_dice 0.3150 20.8s
+[  402.8 min] MATPUSeg_s2 ep 40 loss 1.7476 val_dice 0.4686 22.1s
+[  406.4 min] MATPUSeg_s2 ep 50 loss 1.5531 val_dice 0.4816 21.5s
+[  409.9 min] MATPUSeg_s2 ep 60 loss 1.4802 val_dice 0.5323 20.7s
+[  423.7 min] MATPUSeg_s2 done: {"n": 115, "auc": 0.937, "ap": 0.687, "ece": 0.0842, "ece_T": 0.0959, "dice_lesion": 0.6277, "iou_lesion": 0.4994, "hd95_lesion": 67.3651, "precision_lesion": 0.5473, "recall_lesion": 0.8637, "normal_fp_rate": 1.0, "spearman_entropy_vs_1mdice": 0.6192, "entropy_auroc_wrong_px": 0.8771}
+[  424.0 min] PUUNet_s2 ep 0 loss 1.9192 val_dice 0.2726 16.0s
+[  424.3 min] PUUNet_s2 ep 1 loss 1.6784 val_dice 0.3294 16.2s
+[  424.5 min] PUUNet_s2 ep 2 loss 1.6359 val_dice 0.3002 16.5s
+[  426.7 min] PUUNet_s2 ep 10 loss 1.4155 val_dice 0.3990 17.1s
+[  429.4 min] PUUNet_s2 ep 20 loss 1.3234 val_dice 0.3819 16.6s
+[  432.1 min] PUUNet_s2 ep 30 loss 1.1033 val_dice 0.5162 17.7s
+[  434.8 min] PUUNet_s2 ep 40 loss 0.9805 val_dice 0.5338 17.1s
+[  437.4 min] PUUNet_s2 ep 50 loss 0.9152 val_dice 0.5086 16.5s
+[  440.1 min] PUUNet_s2 ep 60 loss 0.8600 val_dice 0.5810 16.5s
+[  442.8 min] PUUNet_s2 ep 70 loss 0.7747 val_dice 0.5881 16.3s
+[  445.5 min] PUUNet_s2 ep 80 loss 0.7193 val_dice 0.6199 16.9s
+[  448.3 min] PUUNet_s2 ep 90 loss 0.6526 val_dice 0.6412 17.3s
+[  451.8 min] PUUNet_s2 done: {"n": 115, "auc": 0.9539, "ap": 0.764, "ece": 0.05, "ece_T": 0.0582, "dice_lesion": 0.69, "iou_lesion": 0.5744, "hd95_lesion": 48.8434, "precision_lesion": 0.6565, "recall_lesion": 0.8313, "normal_fp_rate": 1.0}
+[  452.1 min] ResUNet_s2 ep 0 loss 1.8581 val_dice 0.2782 15.0s
+[  452.3 min] ResUNet_s2 ep 1 loss 1.6785 val_dice 0.3216 15.4s
+[  452.6 min] ResUNet_s2 ep 2 loss 1.5865 val_dice 0.3570 15.9s
+[  454.8 min] ResUNet_s2 ep 10 loss 1.3611 val_dice 0.4669 17.0s
+[  457.4 min] ResUNet_s2 ep 20 loss 1.1040 val_dice 0.4805 16.3s
+[  460.1 min] ResUNet_s2 ep 30 loss 0.9723 val_dice 0.5584 17.8s
+[  462.6 min] ResUNet_s2 ep 40 loss 0.8459 val_dice 0.5744 16.1s
+[  465.3 min] ResUNet_s2 ep 50 loss 0.7981 val_dice 0.5676 16.3s
+[  467.9 min] ResUNet_s2 ep 60 loss 0.6848 val_dice 0.5682 16.3s
+[  470.5 min] ResUNet_s2 ep 70 loss 0.6111 val_dice 0.6021 16.1s
+[  473.1 min] ResUNet_s2 ep 80 loss 0.5376 val_dice 0.6821 17.0s
+[  475.4 min] ResUNet_s2 done: {"n": 115, "auc": 0.9435, "ap": 0.7583, "ece": 0.0402, "ece_T": 0.0427, "dice_lesion": 0.6998, "iou_lesion": 0.5966, "hd95_lesion": 47.471, "precision_lesion": 0.7108, "recall_lesion": 0.7962, "normal_fp_rate": 0.8333}
+[  475.7 min] UNet_s2 ep 0 loss 1.9557 val_dice 0.2404 13.3s
+[  475.9 min] UNet_s2 ep 1 loss 1.6558 val_dice 0.2241 13.3s
+[  476.1 min] UNet_s2 ep 2 loss 1.5592 val_dice 0.4176 13.7s
+[  477.9 min] UNet_s2 ep 10 loss 1.3359 val_dice 0.4501 14.5s
+[  480.2 min] UNet_s2 ep 20 loss 1.1845 val_dice 0.3432 14.3s
+[  482.4 min] UNet_s2 ep 30 loss 1.1218 val_dice 0.6045 14.2s
+[  484.7 min] UNet_s2 ep 40 loss 0.9951 val_dice 0.6063 14.5s
+[  486.9 min] UNet_s2 ep 50 loss 0.9688 val_dice 0.6122 13.9s
+[  489.2 min] UNet_s2 ep 60 loss 0.8652 val_dice 0.6480 14.8s
+[  491.5 min] UNet_s2 ep 70 loss 0.7948 val_dice 0.5727 14.6s
+[  493.8 min] UNet_s2 ep 80 loss 0.7292 val_dice 0.6260 14.4s
+[  496.1 min] UNet_s2 ep 90 loss 0.6615 val_dice 0.6379 15.6s
+[  498.9 min] UNet_s2 done: {"n": 115, "auc": 0.9565, "ap": 0.7815, "ece": 0.0493, "ece_T": 0.0606, "dice_lesion": 0.612, "iou_lesion": 0.4974, "hd95_lesion": 78.5794, "precision_lesion": 0.5766, "recall_lesion": 0.8282, "normal_fp_rate": 0.6667}
+[  499.1 min] AttUNet_s2 ep 0 loss 1.9362 val_dice 0.2711 13.9s
+[  499.3 min] AttUNet_s2 ep 1 loss 1.6447 val_dice 0.2647 14.0s
+[  499.6 min] AttUNet_s2 ep 2 loss 1.5993 val_dice 0.2705 13.5s
+[  501.4 min] AttUNet_s2 ep 10 loss 1.3417 val_dice 0.3601 15.1s
+[  503.9 min] AttUNet_s2 ep 20 loss 1.1920 val_dice 0.4603 14.5s
+[  506.2 min] AttUNet_s2 ep 30 loss 1.1052 val_dice 0.5707 14.8s
+[  508.6 min] AttUNet_s2 ep 40 loss 0.9817 val_dice 0.5689 14.3s
+[  511.5 min] AttUNet_s2 done: {"n": 115, "auc": 0.9248, "ap": 0.6573, "ece": 0.0667, "ece_T": 0.0308, "dice_lesion": 0.5402, "iou_lesion": 0.4153, "hd95_lesion": 78.7831, "precision_lesion": 0.6141, "recall_lesion": 0.6656, "normal_fp_rate": 0.7778}
+[  511.9 min] UNetPP_s2 ep 0 loss 1.8429 val_dice 0.2502 25.3s
+[  512.3 min] UNetPP_s2 ep 1 loss 1.6019 val_dice 0.2722 25.3s
+[  512.7 min] UNetPP_s2 ep 2 loss 1.5339 val_dice 0.3186 24.9s
+[  516.1 min] UNetPP_s2 ep 10 loss 1.3183 val_dice 0.4860 25.3s
+[  520.3 min] UNetPP_s2 ep 20 loss 1.1732 val_dice 0.4058 25.3s
+[  524.4 min] UNetPP_s2 ep 30 loss 1.0997 val_dice 0.6134 24.9s
+[  528.6 min] UNetPP_s2 ep 40 loss 0.9755 val_dice 0.5853 25.0s
+[  532.8 min] UNetPP_s2 ep 50 loss 0.9688 val_dice 0.6437 25.5s
+[  537.0 min] UNetPP_s2 ep 60 loss 0.8434 val_dice 0.6870 25.3s
+[  541.1 min] UNetPP_s2 ep 70 loss 0.7576 val_dice 0.6214 25.2s
+[  545.3 min] UNetPP_s2 ep 80 loss 0.6882 val_dice 0.6283 25.1s
+[  549.5 min] UNetPP_s2 ep 90 loss 0.6232 val_dice 0.6816 25.6s
+[  554.8 min] UNetPP_s2 done: {"n": 115, "auc": 0.9595, "ap": 0.8033, "ece": 0.0395, "ece_T": 0.0484, "dice_lesion": 0.6663, "iou_lesion": 0.5553, "hd95_lesion": 71.728, "precision_lesion": 0.6533, "recall_lesion": 0.8387, "normal_fp_rate": 0.5556}
+[  555.0 min] ResNet34UNet_s2 ep 0 loss 1.7934 val_dice 0.2727 12.8s
+[  555.2 min] ResNet34UNet_s2 ep 1 loss 1.5088 val_dice 0.4042 13.6s
+[  555.5 min] ResNet34UNet_s2 ep 2 loss 1.4246 val_dice 0.3269 16.0s
+[  557.5 min] ResNet34UNet_s2 ep 10 loss 1.1777 val_dice 0.4700 15.0s
+[  560.2 min] ResNet34UNet_s2 ep 20 loss 1.0309 val_dice 0.4447 15.4s
+[  562.8 min] ResNet34UNet_s2 ep 30 loss 0.9492 val_dice 0.6006 15.0s
+[  565.5 min] ResNet34UNet_s2 ep 40 loss 0.7886 val_dice 0.5982 15.3s
+[  568.2 min] ResNet34UNet_s2 ep 50 loss 0.7439 val_dice 0.6544 15.8s
+[  570.9 min] ResNet34UNet_s2 ep 60 loss 0.6419 val_dice 0.7056 15.9s
+[  573.6 min] ResNet34UNet_s2 ep 70 loss 0.5592 val_dice 0.7106 15.9s
+[  576.3 min] ResNet34UNet_s2 ep 80 loss 0.4880 val_dice 0.7416 15.9s
+[  579.2 min] ResNet34UNet_s2 ep 90 loss 0.4454 val_dice 0.7475 16.9s
+[  582.6 min] ResNet34UNet_s2 done: {"n": 115, "auc": 0.9616, "ap": 0.8293, "ece": 0.0339, "ece_T": 0.0283, "dice_lesion": 0.7241, "iou_lesion": 0.624, "hd95_lesion": 50.9694, "precision_lesion": 0.7406, "recall_lesion": 0.8289, "normal_fp_rate": 0.4444}
+[  582.9 min] MATPUSeg_noPU_s0 ep 0 loss 2.7530 val_dice 0.2610 17.3s
+[  583.2 min] MATPUSeg_noPU_s0 ep 1 loss 2.4004 val_dice 0.2841 17.5s
+[  583.5 min] MATPUSeg_noPU_s0 ep 2 loss 2.2429 val_dice 0.3535 18.6s
+[  585.9 min] MATPUSeg_noPU_s0 ep 10 loss 2.1199 val_dice 0.4391 18.3s
+[  589.1 min] MATPUSeg_noPU_s0 ep 20 loss 1.8342 val_dice 0.4153 18.6s
+[  592.2 min] MATPUSeg_noPU_s0 ep 30 loss 1.6283 val_dice 0.5261 17.7s
+[  595.3 min] MATPUSeg_noPU_s0 ep 40 loss 1.5227 val_dice 0.5019 18.0s
+[  598.5 min] MATPUSeg_noPU_s0 ep 50 loss 1.3632 val_dice 0.5919 19.3s
+[  601.5 min] MATPUSeg_noPU_s0 ep 60 loss 1.2737 val_dice 0.6117 18.1s
+[  604.5 min] MATPUSeg_noPU_s0 ep 70 loss 1.1505 val_dice 0.6139 17.9s
+[  614.4 min] MATPUSeg_noPU_s0 done: {"n": 115, "auc": 0.9474, "ap": 0.7415, "ece": 0.0247, "ece_T": 0.0233, "dice_lesion": 0.6955, "iou_lesion": 0.5926, "hd95_lesion": 45.2975, "precision_lesion": 0.7405, "recall_lesion": 0.7521, "normal_fp_rate": 0.7778, "spearman_entropy_vs_1mdice": 0.3431, "entropy_auroc_wrong_px": 0.8831}
+[  614.7 min] MATPUSeg_noDAG_s0 ep 0 loss 2.9432 val_dice 0.2284 18.2s
+[  615.0 min] MATPUSeg_noDAG_s0 ep 1 loss 2.4888 val_dice 0.2595 18.8s
+[  615.3 min] MATPUSeg_noDAG_s0 ep 2 loss 2.3528 val_dice 0.2991 19.0s
+[  617.9 min] MATPUSeg_noDAG_s0 ep 10 loss 2.2278 val_dice 0.4020 18.8s
+[  621.1 min] MATPUSeg_noDAG_s0 ep 20 loss 1.9162 val_dice 0.5202 19.6s
+[  624.3 min] MATPUSeg_noDAG_s0 ep 30 loss 1.7570 val_dice 0.4726 19.2s
+[  627.5 min] MATPUSeg_noDAG_s0 ep 40 loss 1.6863 val_dice 0.4307 19.4s
+[  630.8 min] MATPUSeg_noDAG_s0 ep 50 loss 1.5146 val_dice 0.5471 18.9s
+[  634.0 min] MATPUSeg_noDAG_s0 ep 60 loss 1.4550 val_dice 0.5704 19.4s
+[  637.1 min] MATPUSeg_noDAG_s0 ep 70 loss 1.2917 val_dice 0.5545 18.9s
+[  640.3 min] MATPUSeg_noDAG_s0 ep 80 loss 1.2626 val_dice 0.5859 18.2s
+[  643.5 min] MATPUSeg_noDAG_s0 ep 90 loss 1.1657 val_dice 0.5821 18.6s
+[  655.7 min] MATPUSeg_noDAG_s0 done: {"n": 115, "auc": 0.9516, "ap": 0.752, "ece": 0.0682, "ece_T": 0.082, "dice_lesion": 0.6943, "iou_lesion": 0.5769, "hd95_lesion": 51.8099, "precision_lesion": 0.6393, "recall_lesion": 0.8656, "normal_fp_rate": 1.0, "spearman_entropy_vs_1mdice": 0.6451, "entropy_auroc_wrong_px": 0.8921}
+[  656.1 min] MATPUSeg_noTF_s0 ep 0 loss 2.9276 val_dice 0.2198 19.5s
+[  656.4 min] MATPUSeg_noTF_s0 ep 1 loss 2.3744 val_dice 0.3646 19.8s
+[  656.7 min] MATPUSeg_noTF_s0 ep 2 loss 2.2654 val_dice 0.3267 20.2s
+[  659.4 min] MATPUSeg_noTF_s0 ep 10 loss 2.1712 val_dice 0.4556 20.2s
+[  662.7 min] MATPUSeg_noTF_s0 ep 20 loss 1.8631 val_dice 0.3790 20.8s
+[  666.0 min] MATPUSeg_noTF_s0 ep 30 loss 1.5876 val_dice 0.4861 19.9s
+[  669.4 min] MATPUSeg_noTF_s0 ep 40 loss 1.4569 val_dice 0.5020 21.4s
+[  672.7 min] MATPUSeg_noTF_s0 ep 50 loss 1.3567 val_dice 0.5776 19.8s
+[  676.1 min] MATPUSeg_noTF_s0 ep 60 loss 1.2545 val_dice 0.5980 21.3s
+[  679.4 min] MATPUSeg_noTF_s0 ep 70 loss 1.0745 val_dice 0.5931 19.7s
+[  682.8 min] MATPUSeg_noTF_s0 ep 80 loss 1.0157 val_dice 0.6261 21.0s
+[  695.7 min] MATPUSeg_noTF_s0 done: {"n": 115, "auc": 0.9435, "ap": 0.7546, "ece": 0.0293, "ece_T": 0.03, "dice_lesion": 0.6502, "iou_lesion": 0.5548, "hd95_lesion": 59.6375, "precision_lesion": 0.7323, "recall_lesion": 0.7351, "normal_fp_rate": 0.5, "spearman_entropy_vs_1mdice": 0.4043, "entropy_auroc_wrong_px": 0.8878}
+[  696.0 min] MATPUSeg_noMCD_s0 ep 0 loss 2.7957 val_dice 0.2555 20.0s
+[  696.4 min] MATPUSeg_noMCD_s0 ep 1 loss 2.3915 val_dice 0.3062 20.6s
+[  696.7 min] MATPUSeg_noMCD_s0 ep 2 loss 2.3020 val_dice 0.2937 21.0s
+[  699.5 min] MATPUSeg_noMCD_s0 ep 10 loss 2.1627 val_dice 0.4211 21.7s
+[  703.0 min] MATPUSeg_noMCD_s0 ep 20 loss 1.8781 val_dice 0.5008 21.0s
+[  706.6 min] MATPUSeg_noMCD_s0 ep 30 loss 1.5782 val_dice 0.5390 20.4s
+[    0.1 min] BUSI: 779 images after removing 1 exact duplicates; {'benign': 437, 'malignant': 209, 'normal': 133}
+[    0.2 min] split sizes {'train': 564, 'test': 115, 'val': 57, 'unused': 43}
+[    0.3 min] BUS-BRA: 1875 images
+[    0.3 min] lesion pixel fraction (train) 0.0791 -> BCE pos_weight 11.65
+[    0.4 min] MATPUSeg: 12.66 M parameters
+[    0.4 min] PUUNet: 8.12 M parameters
+[    0.4 min] ResUNet: 8.12 M parameters
+[    0.4 min] UNet: 7.76 M parameters
+[    0.4 min] AttUNet: 7.85 M parameters
+[    0.4 min] UNetPP: 9.16 M parameters
+[    0.4 min] ResNet34UNet: 24.52 M parameters
+[    0.4 min] MATPUSeg_noPU: 12.66 M parameters
+[    0.4 min] MATPUSeg_noDAG: 12.46 M parameters
+[    0.4 min] MATPUSeg_noTF: 8.32 M parameters
+[    0.4 min] MATPUSeg_noMCD: 12.66 M parameters
+[    0.5 min] MATPUSeg_BCEDice: 12.66 M parameters
+[    0.5 min] MATPUSeg_s0 already done
+[    0.5 min] PUUNet_s0 already done
+[    0.5 min] ResUNet_s0 already done
+[    0.5 min] UNet_s0 already done
+[    0.5 min] AttUNet_s0 already done
+[    0.5 min] UNetPP_s0 already done
+[    0.5 min] ResNet34UNet_s0 already done
+[    0.5 min] MATPUSeg_s1 already done
+[    0.5 min] PUUNet_s1 already done
+[    0.5 min] ResUNet_s1 already done
+[    0.5 min] UNet_s1 already done
+[    0.5 min] AttUNet_s1 already done
+[    0.5 min] UNetPP_s1 already done
+[    0.5 min] ResNet34UNet_s1 already done
+[    0.5 min] MATPUSeg_s2 already done
+[    0.5 min] PUUNet_s2 already done
+[    0.5 min] ResUNet_s2 already done
+[    0.5 min] UNet_s2 already done
+[    0.5 min] AttUNet_s2 already done
+[    0.5 min] UNetPP_s2 already done
+[    0.5 min] ResNet34UNet_s2 already done
+[    0.5 min] MATPUSeg_noPU_s0 already done
+[    0.6 min] MATPUSeg_noDAG_s0 already done
+[    0.6 min] MATPUSeg_noTF_s0 already done
+[    0.7 min] MATPUSeg_noMCD_s0 resumed from checkpoint after epoch 29 (best val Dice 0.5520 at epoch 25)
+[    1.1 min] MATPUSeg_noMCD_s0 ep 30 loss 1.6755 val_dice 0.5443 23.2s
+[    4.7 min] MATPUSeg_noMCD_s0 ep 40 loss 1.6088 val_dice 0.5323 22.8s
+[    8.3 min] MATPUSeg_noMCD_s0 ep 50 loss 1.4234 val_dice 0.6201 22.7s
+[   11.9 min] MATPUSeg_noMCD_s0 ep 60 loss 1.3608 val_dice 0.5770 21.6s
+[   15.5 min] MATPUSeg_noMCD_s0 ep 70 loss 1.2788 val_dice 0.7133 21.5s
+[   19.2 min] MATPUSeg_noMCD_s0 ep 80 loss 1.1456 val_dice 0.7004 21.7s
+[   22.8 min] MATPUSeg_noMCD_s0 ep 90 loss 1.0712 val_dice 0.6563 21.5s
+[   27.4 min] MATPUSeg_noMCD_s0 done: {"n": 115, "auc": 0.9506, "ap": 0.8005, "ece": 0.0312, "ece_T": 0.0323, "dice_lesion": 0.7116, "iou_lesion": 0.6115, "hd95_lesion": 44.7357, "precision_lesion": 0.6862, "recall_lesion": 0.806, "normal_fp_rate": 0.6667}
+[   27.7 min] MATPUSeg_BCEDice_s0 ep 0 loss 1.6884 val_dice 0.1579 20.6s
+[   28.1 min] MATPUSeg_BCEDice_s0 ep 1 loss 1.4160 val_dice 0.3871 20.9s
+[   28.4 min] MATPUSeg_BCEDice_s0 ep 2 loss 1.2282 val_dice 0.4579 21.3s
+[   31.3 min] MATPUSeg_BCEDice_s0 ep 10 loss 1.1283 val_dice 0.4917 21.5s
+[   34.9 min] MATPUSeg_BCEDice_s0 ep 20 loss 0.9186 val_dice 0.5815 20.8s
+[   38.6 min] MATPUSeg_BCEDice_s0 ep 30 loss 0.8172 val_dice 0.6458 21.3s
+[   42.1 min] MATPUSeg_BCEDice_s0 ep 40 loss 0.7544 val_dice 0.6071 20.7s
+[   45.7 min] MATPUSeg_BCEDice_s0 ep 50 loss 0.6729 val_dice 0.6742 21.1s
+[   49.3 min] MATPUSeg_BCEDice_s0 ep 60 loss 0.6145 val_dice 0.7374 21.9s
+[   52.9 min] MATPUSeg_BCEDice_s0 ep 70 loss 0.5603 val_dice 0.7381 22.3s
+[   56.5 min] MATPUSeg_BCEDice_s0 ep 80 loss 0.5280 val_dice 0.7237 22.0s
+[   60.1 min] MATPUSeg_BCEDice_s0 ep 90 loss 0.4868 val_dice 0.7562 22.8s
+[   72.5 min] MATPUSeg_BCEDice_s0 done: {"n": 115, "auc": 0.9356, "ap": 0.7694, "ece": 0.0316, "ece_T": 0.0073, "dice_lesion": 0.6864, "iou_lesion": 0.5988, "hd95_lesion": 47.7816, "precision_lesion": 0.8362, "recall_lesion": 0.6528, "normal_fp_rate": 0.3333, "spearman_entropy_vs_1mdice": 0.345, "entropy_auroc_wrong_px": 0.8892}
+[   72.8 min] MATPUSeg_noPU_s1 ep 0 loss 2.5992 val_dice 0.3399 17.8s
+[   73.1 min] MATPUSeg_noPU_s1 ep 1 loss 2.3286 val_dice 0.3067 17.8s
+[   73.4 min] MATPUSeg_noPU_s1 ep 2 loss 2.2168 val_dice 0.3849 17.6s
+[   75.9 min] MATPUSeg_noPU_s1 ep 10 loss 2.1180 val_dice 0.3832 18.9s
+[   79.1 min] MATPUSeg_noPU_s1 ep 20 loss 1.8228 val_dice 0.4165 19.1s
+[   82.2 min] MATPUSeg_noPU_s1 ep 30 loss 1.6659 val_dice 0.5054 18.8s
+[    0.2 min] BUSI: 779 images after removing 1 exact duplicates; {'benign': 437, 'malignant': 209, 'normal': 133}
+[    0.2 min] split sizes {'train': 564, 'test': 115, 'val': 57, 'unused': 43}
+[    0.3 min] BUS-BRA: 1875 images
+[    0.3 min] lesion pixel fraction (train) 0.0791 -> BCE pos_weight 11.65
+[    0.5 min] MATPUSeg: 12.66 M parameters
+[    0.5 min] PUUNet: 8.12 M parameters
+[    0.5 min] ResUNet: 8.12 M parameters
+[    0.5 min] UNet: 7.76 M parameters
+[    0.5 min] AttUNet: 7.85 M parameters
+[    0.5 min] UNetPP: 9.16 M parameters
+[    0.5 min] ResNet34UNet: 24.52 M parameters
+[    0.5 min] MATPUSeg_noPU: 12.66 M parameters
+[    0.5 min] MATPUSeg_noDAG: 12.46 M parameters
+[    0.5 min] MATPUSeg_noTF: 8.32 M parameters
+[    0.5 min] MATPUSeg_noMCD: 12.66 M parameters
+[    0.5 min] MATPUSeg_BCEDice: 12.66 M parameters
+[    0.5 min] MATPUSeg_s0 already done
+[    0.5 min] PUUNet_s0 already done
+[    0.5 min] ResUNet_s0 already done
+[    0.5 min] UNet_s0 already done
+[    0.5 min] AttUNet_s0 already done
+[    0.5 min] UNetPP_s0 already done
+[    0.5 min] ResNet34UNet_s0 already done
+[    0.6 min] MATPUSeg_s1 already done
+[    0.6 min] PUUNet_s1 already done
+[    0.6 min] ResUNet_s1 already done
+[    0.6 min] UNet_s1 already done
+[    0.6 min] AttUNet_s1 already done
+[    0.6 min] UNetPP_s1 already done
+[    0.6 min] ResNet34UNet_s1 already done
+[    0.6 min] MATPUSeg_s2 already done
+[    0.6 min] PUUNet_s2 already done
+[    0.6 min] ResUNet_s2 already done
+[    0.6 min] UNet_s2 already done
+[    0.6 min] AttUNet_s2 already done
+[    0.6 min] UNetPP_s2 already done
+[    0.6 min] ResNet34UNet_s2 already done
+[    0.6 min] MATPUSeg_noPU_s0 already done
+[    0.6 min] MATPUSeg_noDAG_s0 already done
+[    0.6 min] MATPUSeg_noTF_s0 already done
+[    0.6 min] MATPUSeg_noMCD_s0 already done
+[    0.6 min] MATPUSeg_BCEDice_s0 already done
+[    0.7 min] MATPUSeg_noPU_s1 resumed from checkpoint after epoch 34 (best val Dice 0.5512 at epoch 33)
+[    2.7 min] MATPUSeg_noPU_s1 ep 40 loss 1.5887 val_dice 0.5533 19.7s
+[    6.0 min] MATPUSeg_noPU_s1 ep 50 loss 1.4047 val_dice 0.5316 19.3s
+[    9.5 min] MATPUSeg_noPU_s1 ep 60 loss 1.2957 val_dice 0.5890 21.5s
+[   13.1 min] MATPUSeg_noPU_s1 ep 70 loss 1.1659 val_dice 0.6026 21.4s
+[   16.8 min] MATPUSeg_noPU_s1 ep 80 loss 1.0813 val_dice 0.6505 23.5s
+[   20.3 min] MATPUSeg_noPU_s1 ep 90 loss 0.9852 val_dice 0.6115 23.6s
+[   30.0 min] MATPUSeg_noPU_s1 done: {"n": 115, "auc": 0.9469, "ap": 0.757, "ece": 0.0407, "ece_T": 0.0403, "dice_lesion": 0.696, "iou_lesion": 0.5917, "hd95_lesion": 47.566, "precision_lesion": 0.7384, "recall_lesion": 0.7839, "normal_fp_rate": 0.8333, "spearman_entropy_vs_1mdice": 0.4041, "entropy_auroc_wrong_px": 0.8891}
+[   30.3 min] MATPUSeg_noDAG_s1 ep 0 loss 2.9661 val_dice 0.1849 21.1s
+[   30.7 min] MATPUSeg_noDAG_s1 ep 1 loss 2.5074 val_dice 0.3648 21.7s
+[   31.1 min] MATPUSeg_noDAG_s1 ep 2 loss 2.3353 val_dice 0.2995 21.8s
+[   34.0 min] MATPUSeg_noDAG_s1 ep 10 loss 2.2257 val_dice 0.4657 24.3s
+[   37.6 min] MATPUSeg_noDAG_s1 ep 20 loss 2.0395 val_dice 0.3979 22.1s
+[   41.4 min] MATPUSeg_noDAG_s1 ep 30 loss 1.8853 val_dice 0.4698 23.6s
+[   45.1 min] MATPUSeg_noDAG_s1 ep 40 loss 1.7388 val_dice 0.4989 22.9s
+[   48.8 min] MATPUSeg_noDAG_s1 ep 50 loss 1.5951 val_dice 0.5125 22.6s
+[   52.5 min] MATPUSeg_noDAG_s1 ep 60 loss 1.5090 val_dice 0.5683 22.8s
+[   56.3 min] MATPUSeg_noDAG_s1 ep 70 loss 1.4296 val_dice 0.5264 23.2s
+[   59.9 min] MATPUSeg_noDAG_s1 ep 80 loss 1.2737 val_dice 0.5660 24.1s
+[   72.8 min] MATPUSeg_noDAG_s1 done: {"n": 115, "auc": 0.9528, "ap": 0.7187, "ece": 0.059, "ece_T": 0.0683, "dice_lesion": 0.6924, "iou_lesion": 0.5751, "hd95_lesion": 52.3386, "precision_lesion": 0.6554, "recall_lesion": 0.8179, "normal_fp_rate": 1.0, "spearman_entropy_vs_1mdice": 0.7208, "entropy_auroc_wrong_px": 0.9008}
+[   73.2 min] MATPUSeg_noTF_s1 ep 0 loss 2.7982 val_dice 0.3316 22.2s
+[   73.6 min] MATPUSeg_noTF_s1 ep 1 loss 2.4294 val_dice 0.3186 23.6s
+[   73.9 min] MATPUSeg_noTF_s1 ep 2 loss 2.2686 val_dice 0.3200 21.8s
+[   77.0 min] MATPUSeg_noTF_s1 ep 10 loss 2.1002 val_dice 0.3909 23.5s
+[   80.8 min] MATPUSeg_noTF_s1 ep 20 loss 1.8148 val_dice 0.4393 23.7s
+[   84.6 min] MATPUSeg_noTF_s1 ep 30 loss 1.6258 val_dice 0.5195 23.5s
+[   88.4 min] MATPUSeg_noTF_s1 ep 40 loss 1.4846 val_dice 0.5485 23.7s
+[   92.3 min] MATPUSeg_noTF_s1 ep 50 loss 1.3072 val_dice 0.5925 23.4s
+[   96.0 min] MATPUSeg_noTF_s1 ep 60 loss 1.2355 val_dice 0.6266 22.7s
+[   99.7 min] MATPUSeg_noTF_s1 ep 70 loss 1.1726 val_dice 0.5946 22.2s
+[  103.4 min] MATPUSeg_noTF_s1 ep 80 loss 0.9974 val_dice 0.6179 23.2s
+[  116.8 min] MATPUSeg_noTF_s1 done: {"n": 115, "auc": 0.957, "ap": 0.7732, "ece": 0.0404, "ece_T": 0.0448, "dice_lesion": 0.7055, "iou_lesion": 0.5979, "hd95_lesion": 47.1631, "precision_lesion": 0.6865, "recall_lesion": 0.8259, "normal_fp_rate": 0.8889, "spearman_entropy_vs_1mdice": 0.5203, "entropy_auroc_wrong_px": 0.8948}
+[  117.2 min] MATPUSeg_noMCD_s1 ep 0 loss 2.7826 val_dice 0.3116 21.6s
+[  117.6 min] MATPUSeg_noMCD_s1 ep 1 loss 2.3760 val_dice 0.3026 22.6s
+[  117.9 min] MATPUSeg_noMCD_s1 ep 2 loss 2.2437 val_dice 0.3009 21.6s
+[  120.9 min] MATPUSeg_noMCD_s1 ep 10 loss 2.1808 val_dice 0.3401 22.4s
+[  124.6 min] MATPUSeg_noMCD_s1 ep 20 loss 1.9966 val_dice 0.3917 21.9s
+[  128.4 min] MATPUSeg_noMCD_s1 ep 30 loss 1.9107 val_dice 0.5076 23.6s
+[  132.1 min] MATPUSeg_noMCD_s1 ep 40 loss 1.7733 val_dice 0.4849 22.1s
+[  135.8 min] MATPUSeg_noMCD_s1 ep 50 loss 1.5870 val_dice 0.5503 23.8s
+[  139.6 min] MATPUSeg_noMCD_s1 ep 60 loss 1.4372 val_dice 0.5793 23.1s
+[  143.4 min] MATPUSeg_noMCD_s1 ep 70 loss 1.3230 val_dice 0.5340 23.8s
+[  147.1 min] MATPUSeg_noMCD_s1 ep 80 loss 1.2553 val_dice 0.5986 23.6s
+[  151.0 min] MATPUSeg_noMCD_s1 done: {"n": 115, "auc": 0.9566, "ap": 0.7537, "ece": 0.0496, "ece_T": 0.0606, "dice_lesion": 0.6826, "iou_lesion": 0.5716, "hd95_lesion": 46.603, "precision_lesion": 0.657, "recall_lesion": 0.8159, "normal_fp_rate": 0.9444}
+[  151.3 min] MATPUSeg_BCEDice_s1 ep 0 loss 1.7284 val_dice 0.1579 22.1s
+[  151.7 min] MATPUSeg_BCEDice_s1 ep 1 loss 1.3565 val_dice 0.4170 21.8s
+[  152.1 min] MATPUSeg_BCEDice_s1 ep 2 loss 1.2439 val_dice 0.4311 21.7s
+[  155.0 min] MATPUSeg_BCEDice_s1 ep 10 loss 1.1042 val_dice 0.5239 22.7s
+[  158.8 min] MATPUSeg_BCEDice_s1 ep 20 loss 0.8750 val_dice 0.6095 22.1s
+[  162.5 min] MATPUSeg_BCEDice_s1 ep 30 loss 0.8260 val_dice 0.6270 22.8s
+[  166.2 min] MATPUSeg_BCEDice_s1 ep 40 loss 0.7239 val_dice 0.6779 21.9s
+[  169.9 min] MATPUSeg_BCEDice_s1 ep 50 loss 0.6383 val_dice 0.7234 22.5s
+[  173.6 min] MATPUSeg_BCEDice_s1 ep 60 loss 0.6052 val_dice 0.7504 22.4s
+[  177.3 min] MATPUSeg_BCEDice_s1 ep 70 loss 0.5672 val_dice 0.7103 21.8s
+[  180.9 min] MATPUSeg_BCEDice_s1 ep 80 loss 0.5366 val_dice 0.7439 21.6s
+[  194.4 min] MATPUSeg_BCEDice_s1 done: {"n": 115, "auc": 0.9447, "ap": 0.7734, "ece": 0.0287, "ece_T": 0.0094, "dice_lesion": 0.7071, "iou_lesion": 0.6134, "hd95_lesion": 43.8531, "precision_lesion": 0.8009, "recall_lesion": 0.721, "normal_fp_rate": 0.2778, "spearman_entropy_vs_1mdice": 0.2987, "entropy_auroc_wrong_px": 0.8961}
+[  194.7 min] MATPUSeg_noPU_s2 ep 0 loss 2.8239 val_dice 0.2501 18.7s
+[  195.1 min] MATPUSeg_noPU_s2 ep 1 loss 2.4220 val_dice 0.3353 19.2s
+[  195.4 min] MATPUSeg_noPU_s2 ep 2 loss 2.2588 val_dice 0.3309 20.3s
+[  197.9 min] MATPUSeg_noPU_s2 ep 10 loss 2.1903 val_dice 0.3575 20.4s
+[  201.4 min] MATPUSeg_noPU_s2 ep 20 loss 1.8395 val_dice 0.4503 21.1s
+[  204.7 min] MATPUSeg_noPU_s2 ep 30 loss 1.6123 val_dice 0.5100 20.9s
+[  208.0 min] MATPUSeg_noPU_s2 ep 40 loss 1.4076 val_dice 0.5340 19.9s
+[  211.4 min] MATPUSeg_noPU_s2 ep 50 loss 1.3187 val_dice 0.5565 23.1s
+[  214.6 min] MATPUSeg_noPU_s2 ep 60 loss 1.2015 val_dice 0.5835 19.7s
+[  217.9 min] MATPUSeg_noPU_s2 ep 70 loss 1.1337 val_dice 0.5839 19.9s
+[  221.3 min] MATPUSeg_noPU_s2 ep 80 loss 1.0375 val_dice 0.6422 20.7s
+[  233.2 min] MATPUSeg_noPU_s2 done: {"n": 115, "auc": 0.9491, "ap": 0.751, "ece": 0.0393, "ece_T": 0.0388, "dice_lesion": 0.6728, "iou_lesion": 0.5635, "hd95_lesion": 47.1505, "precision_lesion": 0.7065, "recall_lesion": 0.7797, "normal_fp_rate": 0.5556, "spearman_entropy_vs_1mdice": 0.3717, "entropy_auroc_wrong_px": 0.8996}
+[  233.5 min] MATPUSeg_noDAG_s2 ep 0 loss 2.9892 val_dice 0.1318 18.7s
+[  233.9 min] MATPUSeg_noDAG_s2 ep 1 loss 2.5527 val_dice 0.3087 19.8s
+[  234.2 min] MATPUSeg_noDAG_s2 ep 2 loss 2.4069 val_dice 0.3515 19.8s
+[  236.8 min] MATPUSeg_noDAG_s2 ep 10 loss 2.2425 val_dice 0.3859 20.5s
+[  240.3 min] MATPUSeg_noDAG_s2 ep 20 loss 1.8886 val_dice 0.4460 20.1s
+[  243.7 min] MATPUSeg_noDAG_s2 ep 30 loss 1.7338 val_dice 0.5076 21.3s
+[  247.1 min] MATPUSeg_noDAG_s2 ep 40 loss 1.6052 val_dice 0.5544 21.3s
+[  250.4 min] MATPUSeg_noDAG_s2 ep 50 loss 1.4920 val_dice 0.5251 21.0s
+[  253.6 min] MATPUSeg_noDAG_s2 ep 60 loss 1.3271 val_dice 0.5221 20.9s
+[  256.9 min] MATPUSeg_noDAG_s2 ep 70 loss 1.2244 val_dice 0.5715 20.3s
+[  260.2 min] MATPUSeg_noDAG_s2 ep 80 loss 1.1807 val_dice 0.5723 19.7s
+[  263.5 min] MATPUSeg_noDAG_s2 ep 90 loss 1.1016 val_dice 0.5885 20.8s
+[  276.4 min] MATPUSeg_noDAG_s2 done: {"n": 115, "auc": 0.9562, "ap": 0.7871, "ece": 0.0358, "ece_T": 0.0376, "dice_lesion": 0.6995, "iou_lesion": 0.5873, "hd95_lesion": 44.0456, "precision_lesion": 0.7138, "recall_lesion": 0.8035, "normal_fp_rate": 0.7778, "spearman_entropy_vs_1mdice": 0.6351, "entropy_auroc_wrong_px": 0.9126}
+[  276.7 min] MATPUSeg_noTF_s2 ep 0 loss 2.8941 val_dice 0.3005 19.7s
+[  277.0 min] MATPUSeg_noTF_s2 ep 1 loss 2.4405 val_dice 0.3373 20.2s
+[  277.4 min] MATPUSeg_noTF_s2 ep 2 loss 2.3426 val_dice 0.3101 20.7s
+[  280.2 min] MATPUSeg_noTF_s2 ep 10 loss 2.1947 val_dice 0.4187 22.2s
+[  283.7 min] MATPUSeg_noTF_s2 ep 20 loss 1.8160 val_dice 0.4246 22.5s
+[  287.2 min] MATPUSeg_noTF_s2 ep 30 loss 1.5782 val_dice 0.5152 22.3s
+[  290.7 min] MATPUSeg_noTF_s2 ep 40 loss 1.4897 val_dice 0.5443 22.0s
+[  294.2 min] MATPUSeg_noTF_s2 ep 50 loss 1.3257 val_dice 0.5333 22.1s
+[  297.7 min] MATPUSeg_noTF_s2 ep 60 loss 1.2226 val_dice 0.5565 22.3s
+[  301.2 min] MATPUSeg_noTF_s2 ep 70 loss 1.1148 val_dice 0.5536 22.4s
+[  304.7 min] MATPUSeg_noTF_s2 ep 80 loss 1.0689 val_dice 0.6191 22.3s
+[  317.0 min] MATPUSeg_noTF_s2 done: {"n": 115, "auc": 0.9501, "ap": 0.7592, "ece": 0.0372, "ece_T": 0.0451, "dice_lesion": 0.6934, "iou_lesion": 0.5817, "hd95_lesion": 44.8269, "precision_lesion": 0.6916, "recall_lesion": 0.8054, "normal_fp_rate": 0.7778, "spearman_entropy_vs_1mdice": 0.4964, "entropy_auroc_wrong_px": 0.8952}
+[  317.4 min] MATPUSeg_noMCD_s2 ep 0 loss 2.9331 val_dice 0.2644 21.4s
+[  317.7 min] MATPUSeg_noMCD_s2 ep 1 loss 2.4442 val_dice 0.2889 22.5s
+[  318.1 min] MATPUSeg_noMCD_s2 ep 2 loss 2.3152 val_dice 0.3178 22.0s
+[  321.0 min] MATPUSeg_noMCD_s2 ep 10 loss 2.1989 val_dice 0.3896 22.6s
+[  324.6 min] MATPUSeg_noMCD_s2 ep 20 loss 1.9273 val_dice 0.5132 21.6s
+[  328.3 min] MATPUSeg_noMCD_s2 ep 30 loss 1.7398 val_dice 0.4653 21.1s
+[  331.8 min] MATPUSeg_noMCD_s2 ep 40 loss 1.6399 val_dice 0.5454 21.5s
+[  335.3 min] MATPUSeg_noMCD_s2 ep 50 loss 1.5045 val_dice 0.4734 21.9s
+[  338.9 min] MATPUSeg_noMCD_s2 ep 60 loss 1.3504 val_dice 0.5272 22.4s
+[  342.5 min] MATPUSeg_noMCD_s2 ep 70 loss 1.2864 val_dice 0.6120 21.4s
+[  346.0 min] MATPUSeg_noMCD_s2 ep 80 loss 1.2534 val_dice 0.5794 21.1s
+[  349.6 min] MATPUSeg_noMCD_s2 ep 90 loss 1.1336 val_dice 0.5837 21.2s
+[  350.9 min] MATPUSeg_noMCD_s2 done: {"n": 115, "auc": 0.9502, "ap": 0.7781, "ece": 0.062, "ece_T": 0.0711, "dice_lesion": 0.6605, "iou_lesion": 0.547, "hd95_lesion": 55.9591, "precision_lesion": 0.641, "recall_lesion": 0.806, "normal_fp_rate": 0.6667}
+[  351.2 min] MATPUSeg_BCEDice_s2 ep 0 loss 1.6730 val_dice 0.0877 20.1s
+[  351.6 min] MATPUSeg_BCEDice_s2 ep 1 loss 1.4055 val_dice 0.4148 20.3s
+[  351.9 min] MATPUSeg_BCEDice_s2 ep 2 loss 1.2606 val_dice 0.4336 21.0s
+[  354.7 min] MATPUSeg_BCEDice_s2 ep 10 loss 1.2822 val_dice 0.3546 20.6s
+[  358.3 min] MATPUSeg_BCEDice_s2 ep 20 loss 1.0671 val_dice 0.4820 21.2s
+[  361.9 min] MATPUSeg_BCEDice_s2 ep 30 loss 0.9336 val_dice 0.5760 21.4s
+[  365.4 min] MATPUSeg_BCEDice_s2 ep 40 loss 0.8332 val_dice 0.5535 20.8s
+[  369.0 min] MATPUSeg_BCEDice_s2 ep 50 loss 0.7655 val_dice 0.6031 21.1s
+[  372.6 min] MATPUSeg_BCEDice_s2 ep 60 loss 0.7187 val_dice 0.5928 22.2s
+[  376.2 min] MATPUSeg_BCEDice_s2 ep 70 loss 0.6434 val_dice 0.6560 22.6s
+[    0.1 min] BUSI: 779 images after removing 1 exact duplicates; {'benign': 437, 'malignant': 209, 'normal': 133}
+[    0.1 min] split sizes {'train': 564, 'test': 115, 'val': 57, 'unused': 43}
+[    0.3 min] BUS-BRA: 1875 images
+[    0.3 min] lesion pixel fraction (train) 0.0791 -> BCE pos_weight 11.65
+[    0.4 min] MATPUSeg: 12.66 M parameters
+[    0.4 min] PUUNet: 8.12 M parameters
+[    0.4 min] ResUNet: 8.12 M parameters
+[    0.4 min] UNet: 7.76 M parameters
+[    0.4 min] AttUNet: 7.85 M parameters
+[    0.4 min] UNetPP: 9.16 M parameters
+[    0.4 min] ResNet34UNet: 24.52 M parameters
+[    0.4 min] MATPUSeg_noPU: 12.66 M parameters
+[    0.4 min] MATPUSeg_noDAG: 12.46 M parameters
+[    0.4 min] MATPUSeg_noTF: 8.32 M parameters
+[    0.4 min] MATPUSeg_noMCD: 12.66 M parameters
+[    0.4 min] MATPUSeg_BCEDice: 12.66 M parameters
+[    0.4 min] MATPUSeg_s0 already done
+[    0.4 min] PUUNet_s0 already done
+[    0.4 min] ResUNet_s0 already done
+[    0.4 min] UNet_s0 already done
+[    0.5 min] AttUNet_s0 already done
+[    0.5 min] UNetPP_s0 already done
+[    0.5 min] ResNet34UNet_s0 already done
+[    0.5 min] MATPUSeg_s1 already done
+[    0.5 min] PUUNet_s1 already done
+[    0.5 min] ResUNet_s1 already done
+[    0.5 min] UNet_s1 already done
+[    0.5 min] AttUNet_s1 already done
+[    0.5 min] UNetPP_s1 already done
+[    0.5 min] ResNet34UNet_s1 already done
+[    0.5 min] MATPUSeg_s2 already done
+[    0.5 min] PUUNet_s2 already done
+[    0.5 min] ResUNet_s2 already done
+[    0.5 min] UNet_s2 already done
+[    0.5 min] AttUNet_s2 already done
+[    0.5 min] UNetPP_s2 already done
+[    0.5 min] ResNet34UNet_s2 already done
+[    0.5 min] MATPUSeg_noPU_s0 already done
+[    0.5 min] MATPUSeg_noDAG_s0 already done
+[    0.5 min] MATPUSeg_noTF_s0 already done
+[    0.5 min] MATPUSeg_noMCD_s0 already done
+[    0.5 min] MATPUSeg_BCEDice_s0 already done
+[    0.5 min] MATPUSeg_noPU_s1 already done
+[    0.5 min] MATPUSeg_noDAG_s1 already done
+[    0.5 min] MATPUSeg_noTF_s1 already done
+[    0.5 min] MATPUSeg_noMCD_s1 already done
+[    0.5 min] MATPUSeg_BCEDice_s1 already done
+[    0.5 min] MATPUSeg_noPU_s2 already done
+[    0.5 min] MATPUSeg_noDAG_s2 already done
+[    0.5 min] MATPUSeg_noTF_s2 already done
+[    0.6 min] MATPUSeg_noMCD_s2 already done
+[    0.6 min] MATPUSeg_BCEDice_s2 resumed from checkpoint after epoch 79 (best val Dice 0.7137 at epoch 73)
+[    1.0 min] MATPUSeg_BCEDice_s2 ep 80 loss 0.6023 val_dice 0.6619 22.9s
+[    4.4 min] MATPUSeg_BCEDice_s2 ep 90 loss 0.5694 val_dice 0.7163 20.8s
+[   18.1 min] MATPUSeg_BCEDice_s2 done: {"n": 115, "auc": 0.9523, "ap": 0.7591, "ece": 0.0312, "ece_T": 0.0169, "dice_lesion": 0.697, "iou_lesion": 0.6015, "hd95_lesion": 49.6308, "precision_lesion": 0.7846, "recall_lesion": 0.7177, "normal_fp_rate": 0.3889, "spearman_entropy_vs_1mdice": 0.4282, "entropy_auroc_wrong_px": 0.9002}
+[   18.1 min] finished part AB

@@ -1,0 +1,39 @@
+{
+ "run": "PUUNet_s2",
+ "model": "PUUNet",
+ "seed": 2,
+ "best_epoch": 93,
+ "epochs_run": 100,
+ "best_val_dice": 0.6417382117543255,
+ "temperature": 1.5746726989746094,
+ "params_M": 8.120485,
+ "latency_ms_single": 13.539397716522217,
+ "latency_ms_inference": 27.078795433044434,
+ "mc_dropout": false,
+ "train_minutes": 26.67860012849172,
+ "busi_test": {
+  "n": 115,
+  "auc": 0.9538821953472524,
+  "ap": 0.7640113955429436,
+  "ece": 0.05002430884150143,
+  "ece_T": 0.05824236972341772,
+  "dice_lesion": 0.6900329318916422,
+  "iou_lesion": 0.5743741025077949,
+  "hd95_lesion": 48.84336995208343,
+  "precision_lesion": 0.6564921694107752,
+  "recall_lesion": 0.8312889720135755,
+  "normal_fp_rate": 1.0
+ },
+ "busbra": {
+  "n": 1875,
+  "auc": 0.9314086761917053,
+  "ap": 0.7063387983229948,
+  "ece": 0.05533969234278426,
+  "ece_T": 0.06393077681552765,
+  "dice_lesion": 0.5683536371058261,
+  "iou_lesion": 0.45683411598886475,
+  "hd95_lesion": 68.66527203163383,
+  "precision_lesion": 0.5787962547608105,
+  "recall_lesion": 0.72954325414874
+ }
+}

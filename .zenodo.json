@@ -1,0 +1,16 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing",
+  "description": "Code and results for the article \"Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing\".",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["breast ultrasound", "image segmentation", "external validation"],
+  "language": "eng"
+}

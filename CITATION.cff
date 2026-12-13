@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/busi-added-modules-benchmark"
+keywords:
+  - "breast ultrasound"
+preferred-citation:
+  type: article
+  title: "Do product units, attention gates, Transformers and Monte Carlo dropout improve breast ultrasound segmentation? A pre-specified multi-seed comparison with external testing"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"

@@ -1,0 +1,39 @@
+{
+ "run": "AttUNet_s1",
+ "model": "AttUNet",
+ "seed": 1,
+ "best_epoch": 46,
+ "epochs_run": 67,
+ "best_val_dice": 0.629673689768441,
+ "temperature": 0.7869499325752258,
+ "params_M": 7.851773,
+ "latency_ms_single": 9.344732761383057,
+ "latency_ms_inference": 18.689465522766113,
+ "mc_dropout": false,
+ "train_minutes": 16.12101403872172,
+ "busi_test": {
+  "n": 156,
+  "auc": 0.9561157569851659,
+  "ap": 0.790313935970289,
+  "ece": 0.04763677004727495,
+  "ece_T": 0.03607451772919053,
+  "dice_lesion": 0.6469100027643555,
+  "iou_lesion": 0.5347433552154233,
+  "hd95_lesion": 67.43389470751045,
+  "precision_lesion": 0.6242896833833493,
+  "recall_lesion": 0.793500233750488,
+  "normal_fp_rate": 0.5925925925925926
+ },
+ "busbra": {
+  "n": 1875,
+  "auc": 0.9393307045699955,
+  "ap": 0.7178935382112785,
+  "ece": 0.010720021531924423,
+  "ece_T": 0.016432042780311126,
+  "dice_lesion": 0.506172318407442,
+  "iou_lesion": 0.41712736013418605,
+  "hd95_lesion": 95.90571698615732,
+  "precision_lesion": 0.7022253798689112,
+  "recall_lesion": 0.5495371373106771
+ }
+}
