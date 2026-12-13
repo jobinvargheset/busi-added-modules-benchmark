@@ -1,5 +1,7 @@
 # Added modules for breast ultrasound segmentation: a controlled benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163921.svg)](https://doi.org/10.5281/zenodo.25163921)
+
 Code, plans, split and results for the article "Do added network modules improve breast ultrasound segmentation? A multi-seed comparison with external testing and a decision threshold derived from the loss" (Jobin Varghese, Villa College, Maldives).
 
 | Folder | Content |

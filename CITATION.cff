@@ -4,6 +4,7 @@ title: "Code for: Do added network modules improve breast ultrasound segmentatio
 type: software
 license: MIT
 version: "1.0.0"
+doi: 10.5281/zenodo.25163921
 authors:
   - family-names: "Varghese"
     given-names: "Jobin"
