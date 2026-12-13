@@ -28,13 +28,21 @@ for name,eta in(("beta .1,1",rng.beta(.1,1,20000)),("beta .3,3",rng.beta(.3,3,20
     print(f"{name}: TI {TI:.3f} lam {lam:.1f} eta_c closed {ec:.4f} numerical {num:.4f} | BCE only {1/(1+W):.4f} | bound {max(1/(1+W),(1-al)*TI):.3f} | output at eta=0.5: {qh:.4f} >= tau_w {W/(1+W):.4f}")
 # --- break-even share
 D1,F1,D2,F2=.70,.8,.65,.4; pi=(D1-D2)/((D1-D2)+(F1-F2)); s=lambda d,f,x:(1-x)*d+x*(1-f); assert abs(s(D1,F1,pi)-s(D2,F2,pi))<1e-12
-# --- speckle: product unit and convolution with the same positive weights, Rayleigh amplitude noise averaged over L looks
-print("looks  contrast  CNR conv sim/theory   CNR product unit sim/theory   ratio PU/conv")
-for Lk in(1,4,16,64):
-    for c in(1.2,2.,4.):
-        a=rng.random(9); a/=a.sum(); n=np.sqrt(np.stack([rng.exponential(1,(200000,9)) for _ in range(1)])[0]) if Lk==1 else np.mean([np.sqrt(rng.exponential(1,(200000,9))) for _ in range(Lk)],0)
-        cv=n.std()/n.mean(); sl=np.log(n).std(); u=(a*n).sum(1); v=(a*np.log(n)).sum(1)
-        cc=(c-1)*u.mean()/u.std(); pc=np.log(c)/v.std(); tc=(c-1)/(cv*np.linalg.norm(a)); tp=np.log(c)/(sl*np.linalg.norm(a))
-        assert abs(cc/tc-1)<.02 and abs(pc/tp-1)<.02; print(f"{Lk:4d} {c:8.1f} {cc:10.2f}/{tc:.2f} {pc:15.2f}/{tp:.2f} {pc/cc:18.3f}")
+# --- speckle: 9 independent pixels with Rayleigh speckle, lesion level c against background level 1, equal positive weights
+# convolution = arithmetic mean, product unit = geometric mean. Detection measured by the ROC area, which is symmetric in the two
+# regions and does not change under increasing functions (a contrast-to-noise ratio depends on the region whose noise is used).
+from scipy.stats import norm,rankdata
+from scipy.special import polygamma
+v=np.sqrt(4/np.pi-1); sg=np.pi/np.sqrt(24); print(f"Rayleigh: coefficient of variation {v:.4f}, SD of the logarithm {sg:.4f}, ratio {v/sg:.3f}")
+def auc(x,y): r=rankdata(np.r_[x,y]); n=len(x); return (r[:n].sum()-n*(n+1)/2)/(n*len(y))
+print("contrast  AUC conv sim/theory  AUC product unit sim/theory"); n=9; m=200000
+for c in(.25,.5,.7,.8,.9,1.25,2.):
+    X=np.sqrt(rng.exponential(1,(m,n))); Y=c*np.sqrt(rng.exponential(1,(m,n))); q=[]
+    for f,s_ in((lambda z:z.mean(1),v),(lambda z:np.log(z).mean(1),sg)):
+        A=auc(f(X),f(Y)); A=max(A,1-A); th=norm.cdf(abs(np.log(c))*np.sqrt(n)/(np.sqrt(2)*s_)); assert abs(A-th)<.012,(c,A,th); q+=[A,th]
+    assert q[0]>=q[2]-2e-3; print(f"{c:7.2f} {q[0]:10.4f}/{q[1]:.4f} {q[2]:14.4f}/{q[3]:.4f}")
+for L in(.5,1,2,5,50): assert polygamma(1,L)>1/L      # gamma speckle: variance of the log exceeds the squared coefficient of variation
+# an ordinary convolution of a log-compressed image equals the logarithm of a product unit on the amplitudes
+amp=rng.random((100,9))+.01; k=rng.normal(size=9); assert np.allclose((k*np.log(amp)).sum(1),np.log(np.prod(amp**k,1)))
 x=rng.random((5,9))+.1; a=rng.normal(size=9); g=3.; assert np.allclose(np.exp((a*np.log(g*x)).sum(1)),g**a.sum()*np.exp((a*np.log(x)).sum(1)))
 print("ALL CHECKS PASSED")

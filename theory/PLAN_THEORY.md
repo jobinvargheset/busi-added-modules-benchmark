@@ -53,3 +53,9 @@ Confirmatory hypotheses (each on the mean over the new seeds):
 - C6: the composite network still has a higher false-alarm rate than ResUNet at tau_w.
 Also recorded, without hypotheses: gradient-scaler value and skipped steps per epoch (to see a stalled run), and the product-unit weight sums and norms.
 A stalled or failed run is reported and kept. Everything is reported whatever it shows.
+
+## Correction to T3 (13 Dec 2026, before any confirmatory result was seen; C1 to C6 are unchanged)
+The contrast-to-noise comparison in T3 depends on the region whose noise is used. For a lesion darker than its surroundings (c < 1), |ln c| > 1 - c, so the statement "no advantage for c > 1" does not settle the usual case. It is replaced by a symmetric measure, the ROC area for telling two regions apart:
+- Equal positive weights on n independent pixels: the convolution is the arithmetic mean and the product unit the geometric mean. To first order the detection index is sqrt(n)|ln c|/(sqrt(2) v) for the convolution and sqrt(n)|ln c|/(sqrt(2) sigma) for the product unit, with v the coefficient of variation and sigma the SD of the log amplitude. Rayleigh speckle: v = 0.523, sigma = 0.641, so the product unit is the weaker detector for lesions darker or brighter than the background. Gamma speckle: sigma > v always (trigamma(L) > 1/L).
+- On a log-compressed image z = ln x, an ordinary convolution gives the sum of w ln x, the logarithm of a product unit on the amplitudes. Ordinary convolutions therefore already compute the multiplicative combination for B-mode images.
+Limits: a single unit, not a network; independent pixels; ideal log compression.
